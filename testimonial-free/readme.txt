@@ -1,276 +1,396 @@
-=== Real Testimonials – Testimonial Slider, Collect Customer Reviews and Video Testimonials ===
+=== Real Testimonials – Testimonial Slider, Customer Reviews & Video Testimonials ===
 Contributors: shapedplugin, rubel_miah, khalilu, shamimmiashuhagh
-Tags: testimonials, testimonial slider, video testimonials, social proof, review form
+Tags: testimonials, testimonial slider, review form, video testimonials, social proof
 Requires at least: 6.3
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.1.2
+Stable tag: 4.1.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Collect, manage, and display customer reviews with testimonial sliders, carousels, grids, lists, and review forms. Build with AI or ready patterns.
+Collect reviews with a testimonial form and star ratings, then show a testimonial showcase as a slider, carousel, grid or list.
 
 == Description ==
 
-= Responsive WordPress Testimonial Plugin =
+**[Real Testimonials](https://realtestimonials.io/)** is a testimonial showcase plugin for WordPress that turns happy customers into social proof. Collect reviews with a front-end review form, approve each one before it goes live, and display customer testimonials anywhere as a testimonial slider, testimonial carousel, testimonial grid, or list. Everything runs inside WordPress, with native Gutenberg blocks, ready-made patterns, and a Build with AI assistant.
 
-**Real Testimonials** is a responsive testimonial plugin for creating customer review forms, testimonial showcases, and publishing customer reviews on your WordPress site in minutes.
+= Why You Need Testimonials on Your Website =
 
-Customer reviews serve as social proof and can be an effective sales tool. This plugin helps you create review sliders and grids that can help increase sales and build brand loyalty.
+* **Social proof builds trust** – Visitors trust real customer reviews more than marketing copy.
+* **Help visitors decide** – Many people read reviews before they buy, book, or sign up.
+* **Increase sales and conversions** – Positive customer feedback near your pricing or sign-up page answers doubts at the moment people decide.
+* **Learn from your customers** – Reviews show what customers value and what you can improve.
+* **Strengthen your brand reputation** – A steady flow of real reviews builds credibility over time.
 
-
-**Why You Need Testimonials on Your Website**
-
-Testimonials significantly help your business and organization grow in several ways:
-
-✅ Grow Trust with Social Proof — Customer reviews are often more trustworthy than other content on your site.
-✅ Influence Customer Decisions — Many customers read reviews before making a purchase.
-✅ Improve Sales & Conversion — Positive feedback from customers can help increase sales.
-✅ Gain Valuable Insights — Users' reviews provide feedback about your products or services.
-✅ Enhance Brand Reputation — Over time, reviews help build a strong brand reputation.
-
- [__Live Demo__](https://realtestimonials.io/patterns/#free) | [__Documentation__](https://docs.realtestimonials.io/guide/introduction) | [__Support__](https://shapedplugin.com/create-support-ticket/)
-
-
-= Watch How to Use =
+**[Live Demo](https://realtestimonials.io/patterns/#free)** | **[Documentation](https://docs.realtestimonials.io/guide/introduction)** | **[Video Tutorials](https://www.youtube.com/watch?v=-eSIbpv8Hik&list=PLoUb-7uG-5jM2sjscSqBVj07VXOqt0qHZ)** | **[Support](https://shapedplugin.com/create-support-ticket/)**
 
 [youtube https://www.youtube.com/watch?v=-eSIbpv8Hik&list=PLoUb-7uG-5jM2sjscSqBVj07VXOqt0qHZ]
 
+= Testimonial Showcase Live in Minutes =
 
-**Key Features List**
+1. **Collect** – Get testimonials in three ways: add the **[Testimonial Submission Form](https://realtestimonials.io/patterns/#testimonial-submission-form)** block to any page, add them yourself from the dashboard, or import them from a CSV file.
+2. **Approve** – New submissions arrive as Pending, Private, or Draft. Review them under Real Testimonials → All Testimonials and publish the ones you want to show.
+3. **Showcase** – Insert a **[Slider](https://realtestimonials.io/patterns/#slider)**, **[Carousel](https://realtestimonials.io/patterns/#carousel)**, **[Grid](https://realtestimonials.io/patterns/#grid)** or **[List](https://realtestimonials.io/patterns/#zigzag-list)** block, or pick a Ready Pattern, adjust it in the sidebar, and publish.
 
-* Build Multiple Testimonial Forms
-* Collect, Filter, and Publish Testimonials
-* Create and Manage Testimonial Showcases
-* Build with AI – Describe a layout and get a ready testimonial block
-* Fully Responsive and Mobile-friendly
-* Easy to Use – No Coding Required
-* Shortcode Generator with live preview.
-* Add unlimited testimonials and display them anywhere you want.
-* Enable/Disable autoplay & control speed.
-* Pause the slider on hover.
-* Infinite loop for the slider.
-* Control Columns, Rows, and Spacing
-* Show/hide navigation arrows & pagination dots.
-* Control slider pagination speed.
-* Star rating system.
-* Show/hide section title.
-* Show/hide testimonial title or tagline.
-* Show/hide testimonial content or review message.
-* Show/hide reviewer name.
-* Show/hide star rating.
-* Show/hide reviewer identity or position.
-* Show/hide testimonial image.
-* Set testimonial/reviewer image size.
-* Unlimited color options for every field.
-* Multiple testimonial sliders or showcases (supports more than one slider per page).
-* Unique settings for each testimonial slider.
-* Control the number of testimonial columns on different devices.
-* Testimonials order & order by.
-* Enable/Disable adaptive height for testimonials slider.
-* Touch, swipe, or tap on iOS, Android, and any other touch devices.
-* Enable/Disable mouse drag.
-* Easy to customize and developer-friendly.
-* Ready for translation with WPML, Polylang, qTranslate-x, etc.
-* Widget & RTL ready.
-* Compatible with any theme.
-* Schema.org compliant JSON-LD markup & optimized for speed.
-* Easily Import and Export Testimonials (CSV).
-* Supports all modern browsers: Chrome, Firefox, Safari, Edge, etc.
-* And many more options.
+= Collect Reviews With a Testimonial Form =
 
-= Dedicated Gutenberg Blocks =
+The **[Testimonial Submission Form](https://realtestimonials.io/patterns/#testimonial-submission-form)** block is a native review form for the block editor. Use it to collect reviews and customer feedback on any page, without a separate form plugin.
 
-The plugin ships a complete block system for the block editor. Each block is fully responsive and configurable right from the editor sidebar:
+* **Ready review fields** – Full name, email, designation, star rating, testimonial title, review text, and reviewer photo upload.
+* **Star ratings** – Customers pick 1 to 5 stars, and you can add a short note above the rating.
+* **Configurable fields** – Turn fields on or off, change labels, help text and placeholders, and mark fields as required.
+* **AJAX submission** – The testimonial form submits without reloading the page, and customers see a success message right away.
+* **Form styling** – Style labels, inputs, borders, backgrounds, buttons and messages to match your theme.
 
-* **Testimonial Slider** — A classic slider showcase with autoplay, navigation arrows, pagination dots, and adaptive height.
-* **Testimonial Carousel** — A multi-column carousel with per-device columns, slide-to-scroll, column gap, and infinite loop.
-* **Testimonial Grid** — A responsive grid layout with device-wise column control, ordering, and pagination.
-* **Testimonial List** — A clean list layout with the reviewer image beside each testimonial.
-* **Testimonial Group** — A parent block that holds child blocks and renders them as one combined showcase.
-* **AJAX Pagination** — A child block that adds AJAX-powered pagination to a parent showcase without page reloads.
-* **Testimonial Submission Form** — A native front-end review form with configurable fields, photo upload, AJAX submit, and moderation (pending, hold as private, or draft).
-* **Testimonial Shortcode** — Place any existing testimonial view (shortcode) directly as a block.
-* **Testimonial Form Shortcode** — Place an existing collection form shortcode as a block.
+= Approve Every Review Before It Goes Live =
 
-= Build with AI =
+Every submitted review waits for you. Choose whether new submissions are saved as **Pending**, **Private** or **Draft**, then publish only the customer testimonials you are happy to show. Your site never displays a review you have not seen.
 
-Describe the showcase you want in plain words and Build with AI creates a ready Testimonial Carousel, Slider, Grid, List or Submission Form. Use "Refine with AI" to adjust an existing block. Works with Google Gemini, OpenAI, Anthropic and Groq using your own API key (see External services below).
+= Display Testimonials With 7 Gutenberg Blocks =
 
-= Powerful Admin Dashboard =
+* **[Carousel](https://realtestimonials.io/patterns/#carousel)** – A testimonial carousel with several columns, per-device column counts, slides to scroll, infinite loop and 12 arrow styles.
+* **[Slider](https://realtestimonials.io/patterns/#slider)** – A testimonial slider that shows one review at a time, with autoplay, arrows and dots. Use it as a review slider on landing pages.
+* **[Grid](https://realtestimonials.io/patterns/#grid)** – A responsive testimonial grid with ordering and pagination.
+* **[List](https://realtestimonials.io/patterns/#zigzag-list)** – A clean, stacked list with the reviewer photo beside each testimonial.
+* **[Testimonial Submission Form](https://realtestimonials.io/patterns/#testimonial-submission-form)** – The front-end review form described above.
+* **Classic View Shortcode** – Insert any testimonial view you create under Manage Views into your page as a block.
+* **Classic Form Shortcode** – Insert any testimonial form you create under Testimonial Form into your page as a block.
 
-Version 4.0 brings a completely redesigned, React-powered dashboard: a fast, modern admin app with a personalized welcome screen and every tool one click away.
+Includes 2 free card designs for Carousel, Slider and Grid, and 1 list design.
 
-* **Overview** — A personalized welcome screen plus a Placements table showing where every block, view, form and saved template is used.
-* **Settings** — All plugin settings in one place, including AI Configuration and Custom CSS/JS with a built-in code editor.
-* **Block Visibility** — Enable or disable individual blocks site-wide with one click.
-* **Saved Templates** — Save any showcase you build as a reusable template and insert it anywhere.
-* **Ready Patterns** — A library of pre-built testimonial patterns; preview and insert with one click.
-* **Import/Export** — Export testimonials to CSV and import them back, or move them between sites.
-* **SEO Schema Markup** — Schema.org compliant JSON-LD markup for testimonials to support rich results.
+= SEO Schema Markup for Reviews =
 
-= Works With Your Favorite Page Builder =
+Real Testimonials adds Schema.org JSON-LD markup to your testimonials, so search engines can read your reviews and star ratings, helping them qualify for rich results. Turn it on or off anytime in the settings.
 
-Saved templates can be inserted with dedicated addons for:
+= Speed and Compatibility =
 
-* Elementor
-* Divi 4 & Divi 5 (native Divi 5 module)
-* WPBakery Page Builder
-* Beaver Builder
-* Bricks Builder
-* Oxygen Builder
+* **Loads only what a page needs** – Styles and scripts load only on pages that use the plugin.
+* **RTL ready** – Layouts work on right-to-left language sites.
+* **Developer-friendly** – Custom CSS and JS editor, template overrides, and the `sp_testimonial()` function.
+* **Block visibility** – Turn individual blocks on or off across your site.
 
-= For Support, Features Request, and Bug Reporting =
+= Manage All Your Testimonials =
 
->Ask us at [__Support.__](https://shapedplugin.com/create-support-ticket/)
+Every testimonial lives in one dashboard list, whether a customer submitted it or you added it yourself.
 
-== Real Testimonials Pro Features ==
-While the free version includes all essential options for managing customer reviews, some advanced features are available in the [Pro version](https://realtestimonials.io/).
+* **All Testimonials list** – See each testimonial's photo, reviewer name, star rating, and date at a glance.
+* **Add testimonials manually** – Add client testimonials with a title, the review text in the full editor, a testimonial image, and the reviewer's full name, designation and star rating.
+* **Moderate in bulk** – Filter by Published, Pending, Private, or Draft, then publish, edit, or trash several testimonials at once.
+* **CSV import and export** – Bring in customer reviews you already have, back them up, or move them between sites.
 
-### Pro Features Include:
-* **Customizable Testimonial Forms Builder** - Create professional review forms with a drag-and-drop editor and necessary fields, and collect more testimonials. [Live Demo](https://demos.realtestimonials.io/testimonial-forms/)
-* **Ready Testimonial Layouts and Themes** - Choose from responsive layouts and multiple themes to display customer reviews.
-* **Form Display in Popup/Lightbox** - Show testimonial submission forms in a pop-up window.
-* **Anti-Spam Protection** - Implement Google reCAPTCHA to prevent automated bots from submitting forms.
-* **Enhanced Email Notifications** - Set up customizable automated emails:
-  * Thank-you emails for reviewers
-  * New testimonial notifications for admins
-  * Publication notifications for reviewers
-* **Record and Submit Video Testimonials** - Allow customers to record and submit video testimonials directly through your front-end form.
-* **Flexible Video Display Options** - Choose between inline playback or lightbox display for video testimonials.
-* **Advanced Image Options** - Add retina-ready images with custom styling options, including borders, backgrounds, and display modes.
-* **Reviewer Fallback Images** - Use default images when reviewers don't provide one.
-* **Average Rating Widget** - Display overall customer satisfaction ratings.
-* **AI Review Summary** — An AI-generated summary block built from your collected reviews.
-* **Automated Review Publishing** - Automatically publish reviews based on star ratings.
-* **Live Filters & Search Option for Visitors** - Implement Ajax-powered filters and search option for visitors.
-* **Enhanced Typography & Styling** - Access additional Google Fonts and customization options.
+= Build Testimonial Showcases with AI =
 
+Describe the showcase you want, like "a three-column carousel with star ratings", and **Build with AI** creates a ready Carousel, Slider, Grid, List, or Form block.
+
+It works with OpenAI, Anthropic, Google Gemini, and Groq using your own API key, or with an AI provider already connected in WordPress.
+
+= One-Click 250+ Ready Patterns =
+
+Start from a finished design instead of a blank block. The **[Ready Patterns library](https://realtestimonials.io/patterns/)** has 250+ free and Pro testimonial showcase and form designs. Preview any pattern and insert it with one click, then adjust it in the sidebar.
+
+= Reusable Saved Templates =
+
+Save any testimonial showcase you build as a template, then reuse it anywhere with its shortcode: in posts, pages, widget areas, and page builders. Edit the template once, and every place that uses it updates.
+
+= Track Every Testimonial Placement =
+
+The Overview page lists every page where each block, view, form and saved template is used, so you can find and update any testimonial showcase without searching your site.
+
+= Choose What Testimonial Content to Show =
+
+Show or hide each part of a testimonial:
+
+* Section title
+* Testimonial title
+* Review text
+* Reviewer name
+* Position
+* Star ratings
+* Reviewer photo
+
+Order testimonials by date, title, random order, and more.
+
+= Responsive Device Controls =
+
+Set columns, rows and spacing separately for desktop, tablet and mobile, so every testimonial layout looks right on any device.
+
+= Style Testimonial Cards Your Way =
+
+* Change star rating colors, size and spacing.
+* Set image size, border, background, padding and box shadow.
+* Add hover effects to testimonial cards.
+* Pick colors and typography for every text element.
+
+= Built-In Accessibility for Everyone =
+
+Reviewer photos have alt text, sliders and the review form work with the keyboard by default, and navigation carries screen reader labels.
+
+= Privacy and GDPR =
+
+No visitor cookies or tracking, no comment form changes, and reviewer emails stay hidden. Testimonials stay in your WordPress database. How each feature handles data:
+
+* **Review form** – Submissions are saved on your site and wait for your approval. Add a Terms and Conditions checkbox for consent.
+* **Google Fonts** – Choosing a Google Font in a block loads it from Google for your visitors.
+* **Ready Patterns** – The pattern list is downloaded once from realtestimonials.io. No site data is sent.
+* **Build with AI** – Your prompt and block settings go to your AI provider when you click Generate.
+* **Usage data** – Your site address, admin email, and setup details are sent to ShapedPlugin only if you agree. Turn it off anytime.
+* **Admin notification emails (Pro)** – New review alerts can include the data submitted on the form, depending on the tags you add to the email template.
+
+GDPR compliance depends on how you use the plugin, so check your setup with your legal adviser.
+
+= Who Uses Real Testimonials =
+
+* **Agencies, freelancers and consultants** – Show client testimonials on portfolio and service pages.
+* **Local businesses** – Hotels, restaurants, clinics, salons and real estate agents can show customer reviews near booking and contact forms.
+* **Online stores and SaaS teams** – Feature product reviews and user feedback on sales and pricing pages.
+* **Course creators, coaches, nonprofits and schools** – Share success stories from students, clients and members.
+
+== Real Testimonials Pro ==
+
+The free version covers collecting, approving and displaying reviews. **[Real Testimonials Pro](https://realtestimonials.io/)** adds 10+ more testimonial blocks, video testimonials, a full form builder, trust widgets and live filters.
+
+= Additional 10+ Testimonial Showcase Blocks =
+
+Go beyond the free blocks. **[Real Testimonials Pro](https://realtestimonials.io/)** adds 9 more testimonial blocks, plus Testimonial Group helpers for review summaries, live filters, and Ajax search.
+
+* **[Bento Grid](https://realtestimonials.io/patterns/#bento-grid)** – Mixed-size testimonial cards in a modern bento grid.
+* **[Marquee](https://realtestimonials.io/patterns/#marquee)** – A continuous, auto-scrolling testimonial ticker.
+* **[Masonry](https://realtestimonials.io/patterns/#masonry)** – A masonry layout that fits reviews of different lengths without gaps.
+* **[Polaroid Grid](https://realtestimonials.io/patterns/#polaroid-grid)** – Testimonials styled as a polaroid photo grid.
+* **[Stacked Cards](https://realtestimonials.io/patterns/#stacked-cards)** – Testimonials as a layered slider or a fanned card deck.
+* **[Spotlight](https://realtestimonials.io/patterns/#spotlight)** – Put one review in focus as tabs, an accordion carousel, or a grid of reviewer photos.
+* **[Video Testimonials](https://realtestimonials.io/patterns/#video-testimonials)** – Show the video testimonials you collected in a carousel or grid.
+* **[Record Video](https://realtestimonials.io/patterns/#record-video)** – Let customers record and submit video testimonials from the front end.
+* **[Review Badge](https://realtestimonials.io/patterns/#review-badge)** – Show your overall rating, review count, and a short summary.
+
+= Style Every Testimonial Detail, Your Way =
+
+Give every testimonial showcase its own look. **[Real Testimonials Pro](https://realtestimonials.io/)** adds more layouts, extra card designs, 7 sliding effects, and motion effects.
+
+* **6 Card designs** – 4 more card designs for Carousel, Slider and Grid, plus 2 more list designs.
+* **11 Classic view themes and layouts** – One-click themes plus Thumbnails Slider, Multi-row, Isotope, Masonry and Ticker layouts.
+* **7 Sliding effects and carousel controls** – Slide, Spring, Fade, Flip, Cube, Ken Burns and Coverflow, plus vertical direction, partial slide view and adaptive height.
+* **Motion effects and custom icons** – Hover effects, overlays, entrance and scrolling animations, and your own rating, quote and navigation icons.
+* **Read more options** – Expand long reviews in place, open them in a popup, or link to a single testimonial page.
+
+= Video Testimonials =
+
+Video reviews build more trust than text alone. With **[Real Testimonials Pro](https://realtestimonials.io/)**, customers record one right on your site and you play it anywhere you like.
+
+* **[Record right on your site](https://realtestimonials.io/patterns/#record-video)** – Customers record, preview and submit a video from any device with a camera, including mobile phones, tablets, laptops, and desktops. They can also upload a file instead, up to the size limit you set.
+* **[Popup or inline playback](https://realtestimonials.io/patterns/#record-video)** – Play video testimonials in a lightbox or inside the card.
+
+= Custom Testimonial Form Builder =
+
+Build review forms your way with the **[Real Testimonials Pro](https://realtestimonials.io/)** form builder. **[Live Demo](https://demos.realtestimonials.io/testimonial-forms/)**
+
+* **Drag-and-drop form builder** – Add, remove, and reorder fields by dragging them into place.
+* **Custom testimonial collection form fields** – Add your own fields to collect extra reviewer details.
+* **16 Form fields** – Full name, email, designation, company, testimonial title and content, groups, photo, location with country selector, phone, website, video, star rating, social profiles, consent checkbox and reCAPTCHA.
+
+= Popup Review Form =
+
+Collect reviews without cluttering your page. With **[Real Testimonials Pro](https://realtestimonials.io/)**, a single "Leave a review" button opens the **[Popup Review Form](https://realtestimonials.io/patterns/#submission-form-design-10)**, so visitors can share their feedback in a few clicks without leaving the page they are on. Style the popup to match your site.
+
+= Multiple Testimonial Collection Forms =
+
+Create as many review forms as you need with **[Real Testimonials Pro](https://realtestimonials.io/)**, each with its own fields, style and settings. Auto-publish reviews by star rating, redirect reviewers to any page or URL after they submit, or hide the form once it is sent.
+
+= Captcha Anti-Spam Form Protection =
+
+Add Google reCAPTCHA to any review form to stop spam bots and fake reviews before they reach your dashboard.
+
+= Automated Review Email Notifications =
+
+Thank clients by email when their testimonial is approved, tell reviewers it's awaiting approval, and alert admins to every new review, all with editable templates.
+
+= Review Summary With AI =
+
+Show your overall rating, total reviews, and a star breakdown in one block. **[Real Testimonials Pro](https://realtestimonials.io/)** can also add an **[AI-written summary](https://realtestimonials.io/patterns/#grid-design-11)** of what customers say.
+
+= Average Rating Display =
+
+**[Real Testimonials Pro](https://realtestimonials.io/)** calculates your average rating automatically from every submitted star rating and shows it alongside your testimonials.
+
+= Reviewer Social Profiles =
+
+Link each review to the reviewer's social accounts with **[Real Testimonials Pro](https://realtestimonials.io/)**, so visitors can see the real people behind your testimonials.
+
+= Verified Badge =
+
+Mark reviews from verified customers with a badge in **[Real Testimonials Pro](https://realtestimonials.io/)**, so visitors can tell which feedback you've confirmed.
+
+= Reviewer Image Fallbacks =
+
+No photo? **[Real Testimonials Pro](https://realtestimonials.io/)** shows a Gravatar, a Mystery Person image, the reviewer's initials or your own image instead.
+
+= Manage Testimonials =
+
+Keep a growing library organized with testimonial groups and drag-and-drop ordering. Add richer reviewer details like company name and logo, location, phone, website, and video URL, plus your own custom fields with icons.
+
+= Help Visitors Find Reviews =
+
+Help visitors reach the reviews they care about. **[Real Testimonials Pro](https://realtestimonials.io/)** lets them filter and search testimonials without reloading the page.
+
+* **Live frontend filters** – Filter testimonials by group or star rating, shown as a dropdown or buttons.
+* **Ajax testimonial search** – Let visitors search reviews instantly.
+
+= Fully Compatible with Page Builders & Themes =
+
+Real Testimonials works with your existing setup:
+
+* **Gutenberg and Page Builders** – 7 native blocks, plus Elementor, Divi 4 and 5, WPBakery, Beaver Builder, Bricks and Oxygen
+* **Themes, Languages and Multisite** – Any standards-based theme, WPML, Polylang, GTranslate, WPGlobus and Multisite networks. **[Translate](https://translate.wordpress.org/projects/wp-plugins/testimonial-free/)** it into your language.
+
+= Documentation & Support =
+
+Real Testimonials is beginner-friendly with a minimal learning curve, and it's well documented. Dedicated support is there whenever you need it.
+
+👉 Read the well-organized Real Testimonials **[Documentation](https://docs.realtestimonials.io/guide/introduction)**
+
+👉 Watch the Real Testimonials **[YouTube Playlist](https://www.youtube.com/watch?v=-eSIbpv8Hik&list=PLoUb-7uG-5jM2sjscSqBVj07VXOqt0qHZ)**
+
+👉 Need help? **[Contact our support team](https://shapedplugin.com/create-support-ticket/)** for dedicated support.
+
+👉 Learn more about Real Testimonials at **[realtestimonials.io](https://realtestimonials.io/)**
 
 = Author =
 
-Designed and Developed by [__ShapedPlugin, LLC__](https://shapedplugin.com/)
+**[Real Testimonials](https://realtestimonials.io/)** is a testimonial plugin developed by **[ShapedPlugin LLC](https://shapedplugin.com/)**, a team with over a decade of experience in building WordPress plugins, focused on quality, performance, and ongoing improvements.
 
 == External services ==
 
-This plugin connects to the third-party services below. None of them is contacted on page load or by site visitors; each request is triggered by an administrator action described under its service.
+Real Testimonials connects to these services only in the cases below. No testimonial or visitor data is sent.
 
-= AI providers (Build with AI) =
-
-The optional **Build with AI** feature turns a written request into block settings. It sends a request only when an administrator clicks Generate in the Build with AI dialog of the block editor, or verifies an API key on Settings → AI Configuration. Each request goes to the single provider the administrator selected (or, if that provider fails, to the next one the administrator chooses to try), and contains the text of the request, the block type, the list of settings the block supports, and the block's current non-default settings. The provider's API key is sent with it. No testimonial content, reviewer data or visitor data is sent. Nothing is sent until an API key is saved for a provider (or one is configured in WordPress Settings → Connectors), and the feature can be turned off entirely from the plugin's Modules settings.
-
-* **Google Gemini API** (`generativelanguage.googleapis.com`), provided by Google LLC. [Terms of Service](https://ai.google.dev/gemini-api/terms), [Privacy Policy](https://policies.google.com/privacy)
-* **OpenAI API** (`api.openai.com`), provided by OpenAI, L.L.C. [Terms of Use](https://openai.com/policies/terms-of-use/), [Privacy Policy](https://openai.com/policies/privacy-policy/)
-* **Anthropic API** (`api.anthropic.com`), provided by Anthropic, PBC. [Commercial Terms](https://www.anthropic.com/legal/commercial-terms), [Privacy Policy](https://www.anthropic.com/legal/privacy)
-* **Groq API** (`api.groq.com`), provided by Groq, Inc. [Terms of Use](https://groq.com/terms-of-use/), [Privacy Policy](https://groq.com/privacy-policy/)
-
+* **AI providers** – When an admin clicks Generate or Refine in Build with AI, the prompt, block settings and API key go to the chosen provider: **[Google Gemini](https://ai.google.dev/gemini-api/terms)** (`generativelanguage.googleapis.com`, **[Privacy](https://policies.google.com/privacy)**), **[OpenAI](https://openai.com/policies/terms-of-use/)** (`api.openai.com`, **[Privacy](https://openai.com/policies/privacy-policy/)**), **[Anthropic](https://www.anthropic.com/legal/commercial-terms)** (`api.anthropic.com`, **[Privacy](https://www.anthropic.com/legal/privacy)**) or **[Groq](https://groq.com/terms-of-use/)** (`api.groq.com`, **[Privacy](https://groq.com/privacy-policy/)**).
+* **Usage data (opt-in)** – Only with admin consent, the site URL, admin email, and setup details are sent weekly to ShapedPlugin (`api.shapedplugin.com`). Turn it off under Settings → Advanced Controls. **[Terms](https://shapedplugin.com/terms-and-license/)**, **[Privacy](https://shapedplugin.com/privacy-policy/)**
 
 == Installation ==
 
-= MINIMUM REQUIREMENTS =
+= Minimum Requirements =
 
+* WordPress 6.3 or later
 * PHP 7.4 or later
 * MySQL 5.6 or later
-* WordPress 6.3 or later
 
-**This section describes how to install the plugin and get it working**
+= Automatic Installation =
 
-= AUTOMATIC INSTALLATION (EASIEST WAY) =
+1. In your WordPress dashboard, go to Plugins → Add New Plugin.
+2. Search for "Real Testimonials".
+3. Click Install Now, then Activate.
 
-To do an automatic install of Real Testimonials, log in to your WordPress dashboard, navigate to the Plugins menu, and click Add New Plugin.
-In the search field, type “Real Testimonials by ShapedPlugin”. Once you have found it, you can install it by simply clicking "Install Now" and then "Activate".
+= Manual Installation =
 
-= MANUAL INSTALLATION =
+1. Download testimonial-free.zip.
+2. Go to Plugins → Add New Plugin → Upload Plugin.
+3. Choose testimonial-free.zip and click Install Now.
+4. Activate the plugin.
 
-**Uploading in WordPress Dashboard**
+You can also extract the zip and upload the `testimonial-free` folder to `/wp-content/plugins/` over FTP, then activate it from the Plugins page.
 
-* Download testimonial-free.zip
-* Navigate to the ‘Add New’ in the plugins dashboard
-* Navigate to the ‘Upload’ area
-* Select testimonial-free.zip from your computer
-* Click ‘Install Now’
-* Activate the plugin in the Plugin dashboard
-
-**Using FTP**
-
-* Download testimonial-free.zip
-* Extract the testimonial-free directory to your computer
-* Upload the testimonial-free directory to the /wp-content/plugins/ directory
-* Activate the plugin in the Plugin dashboard
-
-You will now see the Real Testimonials menu in your WordPress admin panel.
-
-The WordPress codex contains <a href="https://wordpress.org/documentation/article/manage-plugins/#installing-plugins-1">instructions</a> on how to install a WordPress plugin.
-
+After activation, open **Real Testimonials** in your admin menu. The Getting Started page walks you through your first review form and testimonial showcase.
 
 == Frequently Asked Questions ==
 
-= How can I Showcase Testimonials? =
-After activating the plugin, you will see “Real Testimonials” in the WordPress Admin Dashboard.
+= How do I show testimonials on a page? =
 
-Firstly, go to “Add New” and add as many testimonials as you want.
+Open a page in the block editor, add a Slider, Carousel, Grid or List block from the Real Testimonials category, and choose which testimonials to show. You can also insert a Ready Pattern for a finished design. In Elementor, Divi and other page builders, save the design as a Saved Template and insert it with the builder's Real Testimonials module.
 
-Secondly, go to Manage Views > Add New.
+= How do I collect reviews from customers? =
 
-You can customize the setting fields as you like and publish, and you will see a generated shortcode in the top area.
+Add the Testimonial Submission Form block to any page. Customers fill in their name, star rating, review and photo, and the review is saved for you to approve. It works as a customer feedback form for any kind of business.
 
-Finally, paste the shortcode into any page or post, or use the Testimonial Shortcode block.
+= Are submitted reviews published automatically? =
 
-Prefer the block editor? Insert the Testimonial Carousel, Slider, Grid or List block directly and configure it from the sidebar — no shortcode needed.
+No. In the free version every submission is saved as Pending, Private or Draft, based on your form setting, so you approve each review first. Real Testimonials Pro can auto-publish reviews based on their star rating.
 
-= Is the Real Testimonials fully responsive? =
-Yes, the Real Testimonials is fully responsive & column-structured. You can control the number of testimonial columns on different devices (Desktop, Tablet, Mobile, etc.).
+= Can I add a testimonial widget to my sidebar? =
 
-= Will it automatically use my existing testimonials when upgrading to Pro? =
-Yes. If you already have testimonials in the free version on your theme or site, you will automatically get the testimonials to use in the Pro version.
+Yes. Use the Real Testimonials widget in any widget area, or the Elementor widget in Elementor. In block themes, add any testimonial block to a template part.
 
-= Should I purchase the Pro version? =
-Real Testimonials Pro includes additional features that extend the functionality of the free version. If you're interested in these advanced features, you can learn more at the [Upgrade to Pro!](https://realtestimonials.io/pricing/?ref=1) page and view the [Live Demo](https://demos.realtestimonials.io/slider/).
+= Can I show client testimonials, business reviews or product reviews? =
 
-= Is the Real Testimonials compatible with my theme or design? =
-Real Testimonials works nicely with any theme if themes are developed according to the WordPress standard.
+Yes. Every testimonial is a review you add or collect, so you can use it for client testimonials, business reviews, product reviews or course feedback. Show them as a review slider, testimonial carousel or testimonial grid anywhere on your site.
 
-= Is the Real Testimonials translation ready? =
-Yes, Real Testimonials is fully translation-ready, supporting .pot language files! You can translate into your language with the following popular plugins, such as WPML, Polylang, qTranslate-x, GTranslate, Google Language Translator, WPGlobus, etc.
+= Does it support video testimonials? =
 
-= For Support and Bug Reporting =
-If you encounter an issue or find any bugs, post it in the [support](https://shapedplugin.com/create-support-ticket/). You can also get support via [WordPress.org](https://wordpress.org/support/plugin/testimonial-free/).
+The free version shows text testimonials with photos and star ratings. Real Testimonials Pro adds video testimonials: customers can record a video right on your site, and you can show the videos in a carousel or grid.
 
+= Can I import testimonials I already have? =
 
+Yes. Export and import testimonials as CSV files from the Tools page in the dashboard.
+
+= Will my old shortcodes keep working after version 4.0? =
+
+Yes. Views and forms you created with earlier versions keep working. Insert them with the Classic View Shortcode and Classic Form Shortcode blocks, or keep using the shortcodes where they are.
+
+= Do I need an API key to use Build with AI? =
+
+Yes. Build with AI uses your own API key from Google Gemini, OpenAI, Anthropic or Groq. Add it under Settings → AI Configuration. The rest of the testimonial plugin works without any API key, and you can turn the AI module off.
+
+= Does it add schema markup for reviews? =
+
+Yes. Real Testimonials adds Schema.org JSON-LD markup to your testimonials, and you can turn it on or off in the settings. Search engines decide whether to show review stars in results.
+
+= Is it responsive and RTL ready? =
+
+Yes. Every layout is responsive, with separate column settings for desktop, tablet and mobile, and full RTL support.
+
+= Will my testimonials carry over if I upgrade to Pro? =
+
+Yes. Real Testimonials Pro uses the same testimonials, views, forms and blocks, so everything you created stays in place.
+
+= Is it translation ready? =
+
+Yes. Real Testimonials includes a .pot file and works with WPML, Polylang and other translation plugins.
+
+= Where can I get support? =
+
+Open a ticket at **[ShapedPlugin Support](https://shapedplugin.com/create-support-ticket/)** or post in the **[WordPress.org forum](https://wordpress.org/support/plugin/testimonial-free/)**.
 
 == Screenshots ==
-1. Testimonial Carousel block
-2. Testimonial Slider block
-3. Testimonial Grid block
-4. Testimonial Submission Form block
-5. Saved Templates
-6. Settings Page
-7. Testimonial Slider with Shortcode
-8. Testimonial Carousel with Shortcode
-9. Testimonial Grid with Shortcode
-10. Testimonial Form with Shortcode
-11. Add New Testimonials
-12. All Testimonials
-13. All Testimonial Views (Shortcodes)
-14. General Settings
-15. Theme Settings
-16. Basic Preferences
-17. Testimonial Content
-18. Reviewer Information
-19. Star Rating
-20. Reviewer Image
-21. Slider Basics
-22. Navigation
-23. Pagination
-24. Miscellaneous
-25. Typography
-26. Create Testimonial Form
-27. Testimonial Form Styles
-28. Form Status Control
-29. Form Labels and Message
 
+1. Testimonial carousel block with star ratings and reviewer photos.
+2. Testimonial slider block showing one review at a time.
+3. Testimonial grid block with a responsive multi-column layout.
+4. Testimonial Submission Form block for collecting customer reviews.
+5. Ready Patterns library of pre-built testimonial layouts you can insert in one click.
+6. Build with AI turns a plain-language prompt into a fully configured testimonial block.
+7. Elementor widgets for placing testimonials and saved templates on any Elementor page.
+8. Saved Templates for reusing a testimonial showcase anywhere.
+9. Plugin Settings page.
+10. Testimonial slider created with a classic shortcode view.
+11. Testimonial carousel created with a classic shortcode view.
+12. Testimonial grid created with a classic shortcode view.
+13. Testimonial form created with a classic form shortcode.
+14. Add a new testimonial from the dashboard.
+15. All Testimonials list for reviewing and approving reviews.
+16. All Testimonial Views (shortcodes) list.
+17. General settings for a testimonial view.
+18. Theme settings.
+19. Basic display preferences.
+20. Testimonial content settings.
+21. Reviewer information settings.
+22. Star rating settings.
+23. Reviewer image settings.
+24. Slider basics.
+25. Slider navigation settings.
+26. Slider pagination settings.
+27. Miscellaneous slider settings.
+28. Typography settings.
+29. Create a testimonial form.
+30. Testimonial form style settings.
+31. Form status control for moderating submissions.
+32. Form labels and messages.
 
 == Changelog ==
+
+= 4.1.3 – Dec 1, 2026 =
+* Fixed: The Saved Template shortcode panel widening the block editor sidebar.
+* Fixed: A stray line appearing under the block settings tabs on hover.
+* Fixed: Block settings tab labels not vertically centered.
+* Fixed: A blue focus ring staying on dropdowns in the block settings after choosing a value.
+* Tested: WordPress 7.2 compatibility.
 
 = 4.1.2 – Nov 10, 2026 =
 * Fixed: Exported CSV cells that spreadsheet apps could run as formulas.
@@ -744,3 +864,8 @@ If you encounter an issue or find any bugs, post it in the [support](https://sha
 
 = 1.0 =
 * First Release
+
+== Upgrade Notice ==
+
+= 4.1.3 =
+WordPress 7.2 compatibility with block editor settings panel fixes.
