@@ -133,6 +133,8 @@ class SPFTESTIMONIAL {
 
 		// Set constants.
 		self::constants();
+		// load text domain.
+		self::register_text_domain();
 
 		// Include files.
 		self::includes();
@@ -142,6 +144,13 @@ class SPFTESTIMONIAL {
 		}
 
 		return self::$instance;
+	}
+
+	/**
+	 * Load TextDomain for plugin.
+	 */
+	public static function register_text_domain() {
+		load_plugin_textdomain( 'testimonial-free', false, dirname( plugin_basename( __FILE__ ), 6 ) . '/languages/' );
 	}
 
 	/**
@@ -492,7 +501,8 @@ class SPFTESTIMONIAL {
 					'previewJS'     => esc_url( SP_TFREE_URL . 'Frontend/assets/js/sp-scripts' . $min . '.js' ),
 					'i18n'          => array(
 						'confirm'         => esc_html__( 'Are you sure?', 'testimonial-free' ),
-						'typing_text'     => esc_html__( 'Please enter or more characters', 'testimonial-free' ),
+						/* translators: %s: minimum number of characters. */
+						'typing_text'     => esc_html__( 'Please enter %s or more characters', 'testimonial-free' ),
 						'searching_text'  => esc_html__( 'Searching...', 'testimonial-free' ),
 						'no_results_text' => esc_html__( 'No results found.', 'testimonial-free' ),
 					),

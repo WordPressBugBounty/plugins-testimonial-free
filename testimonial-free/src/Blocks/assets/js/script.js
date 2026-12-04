@@ -276,6 +276,119 @@
 		};
 	};
 
+	// The settings SwiperConfig.php puts in data-swiper-settings, by type.
+	// The attribute is markup, and markup in a post can be anyone's: a
+	// contributor can plant a `.sp-real-testimonial-block` with settings of
+	// their own. Swiper deep-merges breakpoints into its params and writes
+	// some options into the page as HTML (pagination.bulletElement, the a11y
+	// messages), so nothing reaches it as the attribute had it: every setting
+	// is rebuilt from a boolean, a finite number or a fixed string, and any
+	// other key, nested ones included, is dropped.
+	const SETTING_FLAGS = [
+		'rtl',
+		'loop',
+		'grabCursor',
+		'followFinger',
+		'watchOverflow',
+		'roundLengths',
+		'centeredSlides',
+		'watchSlidesProgress',
+		'allowTouchMove',
+		'simulateTouch',
+		'resistance',
+		// Ours, not Swiper's: whether the block shows its arrows.
+		'navigation',
+	];
+	const SETTING_NUMBERS = ['speed', 'resistanceRatio'];
+	const SWIPER_EFFECTS = ['slide', 'fade', 'cube', 'flip'];
+	const SETTING_MODULES = {
+		autoplay: {
+			flags: ['pauseOnMouseEnter', 'disableOnInteraction', 'stopOnLastSlide', 'reverseDirection'],
+			numbers: ['delay'],
+		},
+		keyboard: { flags: ['enabled', 'onlyInViewport'], numbers: [] },
+		mousewheel: { flags: ['forceToAxis', 'releaseOnEdges'], numbers: ['sensitivity'] },
+		freeMode: { flags: ['enabled', 'sticky', 'momentum', 'momentumBounce'], numbers: [] },
+	};
+
+	const isPlainObject = (value) =>
+		!!value && typeof value === 'object' && !Array.isArray(value);
+
+	// A finite number of zero or more, or undefined.
+	const toSettingNumber = (value) => {
+		const number = typeof value === 'string' && value.trim() !== '' ? Number(value) : value;
+		return typeof number === 'number' && Number.isFinite(number) && number >= 0
+			? number
+			: undefined;
+	};
+
+	// The named keys of `source` that hold a boolean or a number.
+	const pickTyped = (source, flags, numbers) => {
+		const picked = {};
+		flags.forEach((key) => {
+			if (typeof source[key] === 'boolean') {
+				picked[key] = source[key];
+			}
+		});
+		numbers.forEach((key) => {
+			const number = toSettingNumber(source[key]);
+			if (number !== undefined) {
+				picked[key] = number;
+			}
+		});
+		return picked;
+	};
+
+	// The per-view settings, used at the top level and in each breakpoint.
+	const pickPerView = (source) => {
+		const picked = pickTyped(source, [], ['slidesPerGroup', 'spaceBetween']);
+		const perView = source.slidesPerView === 'auto' ? 'auto' : toSettingNumber(source.slidesPerView);
+		if (perView === 'auto' || perView > 0) {
+			picked.slidesPerView = perView;
+		}
+		return picked;
+	};
+
+	/**
+	 * Rebuild the settings read from data-swiper-settings from typed values.
+	 *
+	 * @param {Object} raw The parsed attribute.
+	 * @return {Object} Settings that hold only what SwiperConfig.php emits.
+	 */
+	const cleanSwiperSettings = (raw) => {
+		const settings = {
+			...pickTyped(raw, SETTING_FLAGS, SETTING_NUMBERS),
+			...pickPerView(raw),
+			effect: SWIPER_EFFECTS.includes(raw.effect) ? raw.effect : 'slide',
+			direction: 'horizontal',
+		};
+		// Only compared with 'dynamic'.
+		if (typeof raw.paginationStyle === 'string' && /^[a-z-]+$/.test(raw.paginationStyle)) {
+			settings.paginationStyle = raw.paginationStyle;
+		}
+
+		// Swiper breakpoints are min-widths in px; '@1.5' ratios are never emitted.
+		if (isPlainObject(raw.breakpoints)) {
+			settings.breakpoints = {};
+			Object.keys(raw.breakpoints).forEach((width) => {
+				if (/^\d+$/.test(width) && isPlainObject(raw.breakpoints[width])) {
+					settings.breakpoints[width] = pickPerView(raw.breakpoints[width]);
+				}
+			});
+		}
+
+		Object.keys(SETTING_MODULES).forEach((name) => {
+			const value = raw[name];
+			if (value === undefined) {
+				return;
+			}
+			const { flags, numbers } = SETTING_MODULES[name];
+			settings[name] = isPlainObject(value) ? pickTyped(value, flags, numbers) : value === true;
+		});
+
+		return settings;
+	};
+
 	/**
 	 * Whether an element sits inside a rendered testimonial body.
 	 *
@@ -316,18 +429,18 @@
 			return;
 		}
 
-		let settings;
+		let raw;
 		try {
-			settings = JSON.parse(sliderEl.dataset.swiperSettings);
+			raw = JSON.parse(sliderEl.dataset.swiperSettings);
 		} catch (e) {
 			// eslint-disable-next-line no-console
 			console.error('Invalid swiper settings:', e);
 			return;
 		}
-		if (!settings || typeof settings !== 'object') {
+		if (!isPlainObject(raw)) {
 			return;
 		}
-		delete settings.virtual;
+		const settings = cleanSwiperSettings(raw);
 
 		const parent = sliderEl.parentElement;
 		const paginationEl =
@@ -353,6 +466,7 @@
 		// their roles in either Carousel Direction.
 		const swiperConfig = {
 			...settings,
+			a11y: { scrollOnFocus: false },
 			navigation: hasNav ? { nextEl, prevEl } : false,
 			pagination: buildPaginationConfig(paginationEl, paginationStyle),
 			on: {
@@ -478,16 +592,28 @@
 			return;
 		}
 
+		// Markup as well, like data-swiper-settings: a broken or planted value
+		// must not stop the boot of the blocks after this one, and only the
+		// values AjaxPagination.php emits are read.
+		let paginationData;
+		try {
+			paginationData = JSON.parse(paginationWrapper.dataset.pagination || '{}');
+		} catch (e) {
+			// eslint-disable-next-line no-console
+			console.error('Invalid pagination settings:', e);
+			return;
+		}
+		if (!isPlainObject(paginationData)) {
+			return;
+		}
+		const oneOf = (value, allowed) => (allowed.includes(value) ? value : '');
+		const itemsPerPage = Math.max(1, toInt(paginationData.itemsPerPage, 4));
+		const paginationButtonType = oneOf(paginationData.paginationButtonType, ['load-more', 'number']);
+
 		// initialLimit = cards already in DOM from first render; totalItems =
 		// full matching count. Both feed the totalPages math below.
 		const initialLimit = toInt(mainBlock?.dataset.limit);
 		const totalItems = toInt(mainBlock?.dataset.totalPosts);
-
-		const paginationData = JSON.parse(
-			paginationWrapper.dataset.pagination || '{}'
-		);
-		const itemsPerPage = parseInt(paginationData?.itemsPerPage);
-		const { paginationButtonType, paginationNumberType } = paginationData;
 
 		let currentPage = 1;
 		let isLoading = false;
@@ -595,6 +721,12 @@
 			if (!buttonsWrapper) {
 				return;
 			}
+			const paginationNumberType = oneOf(paginationData.paginationNumberType, [
+				'number',
+				'number-arrow',
+				'number-prev-next-arrow',
+				'prev-next',
+			]);
 			// PHP renders prev/next stubs — keep them, manage numbered between.
 			const prevBtn = buttonsWrapper.querySelector('.prev-button');
 			const nextBtn = buttonsWrapper.querySelector('.next-button');

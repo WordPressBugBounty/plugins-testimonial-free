@@ -40,7 +40,8 @@
 	border: 1px solid #dddddd;
 	padding: 8px 14px;
 	border-radius: 4px;
-	font-size: 14px;
+	font-family: inherit;
+	font-size: 16px;
 	line-height: 1;
 	box-sizing: border-box;
 }
@@ -51,7 +52,8 @@
 	border: 1px solid #dddddd;
 	padding: 10px 14px;
 	border-radius: 0;
-	font-size: 14px;
+	font-family: inherit;
+	font-size: 16px;
 	border-radius: 4px;
 	margin-bottom: -8px;
 }
@@ -64,13 +66,14 @@
 /* styling before and after text of form input field */
 .sp-tpro-fronted-form .sp-tpro-form-field .tpro_client_before,
 .sp-tpro-fronted-form .sp-tpro-form-field .tpro_client_after {
-	font-family: Roboto;
 	color: #444444;
 	font-size: 13px;
 	font-style: italic;
 	font-weight: 400;
 	line-height: 20px;
 	letter-spacing: 0em;
+	/* An untranslated (English) help text keeps its "?" and "." at the end on an RTL site. */
+	unicode-bidi: plaintext;
 }
 
 .sp-tpro-fronted-form .sp-tpro-form-field .tpro_client_after.tpro-after-rating {
@@ -100,12 +103,13 @@
 }
 
 .sp-tpro-fronted-form .sp-tpro-form-field .sp-testimonial-input-field .sp-maximum_length {
-	font-family: Roboto;
 	font-size: 12px;
 	font-style: italic;
 	font-weight: 400;
 	float: right;
 	margin-top: 6px;
+	/* An untranslated (English) counter reads "0 … out of 50" on an RTL site too, and keeps its place. */
+	unicode-bidi: plaintext;
 }
 
 .sp-testimonial-form-container span.sp-required-asterisk-symbol {
@@ -120,4 +124,13 @@
 	color: #444;
 	font-weight: 400;
 	padding-bottom: 6px;
+	/* Same as the help text: the English line keeps its "." at the end on an RTL site. */
+	unicode-bidi: plaintext;
+}
+
+/* plaintext aligns an English block (this line, the photo help text) to the left on an RTL site; keep it on the right. */
+[dir="rtl"] .sp-tpro-fronted-form .sp-tpro-form-field .tpro_client_before,
+[dir="rtl"] .sp-tpro-fronted-form .sp-tpro-form-field .tpro_client_after,
+[dir="rtl"] .sp-testimonial-form-container .sp-testimonial-required-message {
+	text-align: right;
 }

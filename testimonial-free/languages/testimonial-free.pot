@@ -2,20 +2,20 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Real Testimonials 4.0.0\n"
+"Project-Id-Version: Real Testimonials 4.1.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/testimonial-free\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-30T09:42:29+00:00\n"
+"POT-Creation-Date: 2026-12-04T06:56:57+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: testimonial-free\n"
 
 #. Plugin Name of the plugin
-#: testimonial-free.php src/Admin/Admin.php:340
+#: testimonial-free.php src/Admin/Admin.php:344
 #: src/Admin/PageBuilders/Beaver/Beaver_Builder.php:35
 #: src/Admin/PageBuilders/Beaver/Beaver_Builder.php:135
 #: src/Admin/PageBuilders/Bricks/Bricks_Builder.php:71
@@ -34,16 +34,16 @@ msgstr ""
 
 #. Description of the plugin
 #: testimonial-free.php dist/rtp-blocks.js dist/rtp-dashboard.js
-msgid "Real Testimonials is a responsive and customizable testimonial plugin for WordPress. Easily collect customer reviews and video testimonials with review forms, display them in beautiful layouts, and publishing—all in just a few minutes."
+msgid "Real Testimonials is a responsive and customizable testimonial plugin for WordPress. Easily collect customer reviews and video testimonials with review forms, display them in beautiful layouts, and publish them—all in just a few minutes."
 msgstr ""
 
 #. Author of the plugin
-#: testimonial-free.php dist/rtp-blocks.js dist/rtp-dashboard.js
+#: testimonial-free.php dist/rtp-dashboard.js
 msgid "ShapedPlugin LLC"
 msgstr ""
 
 #. Author URI of the plugin
-#: testimonial-free.php dist/rtp-blocks.js dist/rtp-dashboard.js
+#: testimonial-free.php dist/rtp-dashboard.js
 msgid "https://shapedplugin.com/"
 msgstr ""
 
@@ -53,167 +53,168 @@ msgstr ""
 
 #: src/Admin/Admin.php:206
 #: src/Admin/Admin.php:207
-#: src/Admin/Admin.php:219
 #: src/Admin/Admin.php:221
+#: src/Admin/Admin.php:223
 #: src/Includes/TestimonialFree.php:183
 msgid "Manage Views"
 msgstr ""
 
-#: src/Admin/Admin.php:220
+#: src/Admin/Admin.php:222
 msgid "Manage View"
 msgstr ""
 
-#: src/Admin/Admin.php:222
-#: src/Admin/Admin.php:254
-#: src/Admin/Admin.php:343
-#: src/Admin/Admin.php:344
+#: src/Admin/Admin.php:224
+#: src/Admin/Admin.php:258
+#: src/Admin/Admin.php:347
+#: src/Admin/Admin.php:348
 msgid "Add New"
 msgstr ""
 
-#: src/Admin/Admin.php:223
+#: src/Admin/Admin.php:225
 msgid "Add New View"
 msgstr ""
 
-#: src/Admin/Admin.php:224 src/Admin/Admin.php:256 src/Admin/Admin.php:345
-#: src/Admin/Dashboard/SavedTemplates.php:65 dist/rtp-dashboard.js
+#: src/Admin/Admin.php:226 src/Admin/Admin.php:260 src/Admin/Admin.php:349
+#: src/Admin/Dashboard/SavedTemplates.php:65 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Edit"
 msgstr ""
 
-#: src/Admin/Admin.php:225
+#: src/Admin/Admin.php:227
 msgid "Edit View"
 msgstr ""
 
-#: src/Admin/Admin.php:226
+#: src/Admin/Admin.php:228
 msgid "New View"
 msgstr ""
 
-#: src/Admin/Admin.php:227
+#: src/Admin/Admin.php:229
 msgid "Search View"
 msgstr ""
 
-#: src/Admin/Admin.php:228
+#: src/Admin/Admin.php:230
 msgid "No View Found"
 msgstr ""
 
-#: src/Admin/Admin.php:229
+#: src/Admin/Admin.php:231
 msgid "No View Found in Trash"
 msgstr ""
 
-#: src/Admin/Admin.php:230
+#: src/Admin/Admin.php:232
 msgid "Parent View"
 msgstr ""
 
-#: src/Admin/Admin.php:238 src/Admin/Dashboard/BlockUsage.php:732
-#: dist/rtp-dashboard.js
+#: src/Admin/Admin.php:240 src/Admin/Dashboard/BlockUsage.php:731
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Form"
 msgstr ""
 
-#: src/Admin/Admin.php:239
+#: src/Admin/Admin.php:241
 msgid "Generate forms for Frontend."
 msgstr ""
 
-#: src/Admin/Admin.php:251 src/Admin/Admin.php:252 src/Admin/Admin.php:253
+#: src/Admin/Admin.php:255 src/Admin/Admin.php:256 src/Admin/Admin.php:257
 #: dist/rtp-dashboard.js
 msgid "Testimonial Form"
 msgstr ""
 
-#: src/Admin/Admin.php:255
+#: src/Admin/Admin.php:259
 msgid "Add New Form"
 msgstr ""
 
-#: src/Admin/Admin.php:257
+#: src/Admin/Admin.php:261
 msgid "Edit Form"
 msgstr ""
 
-#: src/Admin/Admin.php:258
+#: src/Admin/Admin.php:262
 msgid "New Form"
 msgstr ""
 
-#: src/Admin/Admin.php:259
+#: src/Admin/Admin.php:263
 msgid "Search Forms"
 msgstr ""
 
-#: src/Admin/Admin.php:260
+#: src/Admin/Admin.php:264
 msgid "No Form Found"
 msgstr ""
 
-#: src/Admin/Admin.php:261
+#: src/Admin/Admin.php:265
 msgid "No Form Found in Trash"
 msgstr ""
 
-#: src/Admin/Admin.php:262
+#: src/Admin/Admin.php:266
 msgid "Parent Form"
 msgstr ""
 
-#: src/Admin/Admin.php:293
+#: src/Admin/Admin.php:297
 msgid "You are only allowed to have one form in lite version."
 msgstr ""
 
-#. translators: %s is replaced with 'member plural name'
-#: src/Admin/Admin.php:338
+#. translators: %s is replaced with the testimonial plural name
 #: src/Admin/Admin.php:342
+#: src/Admin/Admin.php:346
 #, php-format
 msgid "All %s"
 msgstr ""
 
-#. translators: %s is replaced with 'member plural name'
-#: src/Admin/Admin.php:347
+#. translators: %s is replaced with the testimonial singular name
+#: src/Admin/Admin.php:351
 #, php-format
 msgid "Edit %s"
 msgstr ""
 
-#. translators: %s is replaced with 'member plural name'
-#: src/Admin/Admin.php:349
+#. translators: %s is replaced with the testimonial singular name
+#: src/Admin/Admin.php:353
 #, php-format
 msgid "New %s"
 msgstr ""
 
-#. translators: %s is replaced with 'member plural name'
-#: src/Admin/Admin.php:351
+#. translators: %s is replaced with the testimonial plural name
+#: src/Admin/Admin.php:355
 #, php-format
 msgid "Search %s"
 msgstr ""
 
-#. translators: %s is replaced with 'member plural name'
-#: src/Admin/Admin.php:353
+#. translators: %s is replaced with the testimonial plural name
+#: src/Admin/Admin.php:357
 #, php-format
 msgid "No %s found"
 msgstr ""
 
-#. translators: %s is replaced with 'member plural name'
-#: src/Admin/Admin.php:355
+#. translators: %s is replaced with the testimonial plural name
+#: src/Admin/Admin.php:359
 #, php-format
 msgid "No %s found in Trash"
 msgstr ""
 
-#. translators: %s is replaced with 'member plural name'
-#: src/Admin/Admin.php:357
+#. translators: %s is replaced with the testimonial plural name
+#: src/Admin/Admin.php:361
 #, php-format
 msgid "Parent %s"
 msgstr ""
 
-#. translators: %s is replaced with 'member plural name'
-#: src/Admin/Admin.php:359
+#. translators: %s is replaced with the testimonial singular name
+#: src/Admin/Admin.php:363
 #, php-format
 msgid "%s Image"
 msgstr ""
 
-#. translators: %s is replaced with 'member plural name'
-#: src/Admin/Admin.php:361
+#. translators: %s is replaced with the testimonial singular name
+#: src/Admin/Admin.php:365
 #, php-format
 msgid "Set %s image"
 msgstr ""
 
-#: src/Admin/Admin.php:362
+#: src/Admin/Admin.php:366
 msgid "Remove image"
 msgstr ""
 
-#: src/Admin/Admin.php:363
+#: src/Admin/Admin.php:367
 msgid "Use as image"
 msgstr ""
 
-#. translators: %s is replaced with 'member plural name'
-#: src/Admin/Admin.php:372
+#. translators: %s is replaced with the testimonial singular name
+#: src/Admin/Admin.php:376
 #, php-format
 msgid "%s custom post type."
 msgstr ""
@@ -289,7 +290,7 @@ msgstr ""
 msgid "Widget"
 msgstr ""
 
-#: src/Admin/Dashboard/BlockUsage.php:778
+#: src/Admin/Dashboard/BlockUsage.php:777
 #: src/Admin/Dashboard/ManageAPI.php:413
 msgid "(no title)"
 msgstr ""
@@ -307,8 +308,8 @@ msgid "Real Testimonials Settings"
 msgstr ""
 
 #: src/Admin/Dashboard/Dashboard.php:94
-#: src/Admin/PageBuilders/Elementor/Elementor_Widget.php:124
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: src/Admin/PageBuilders/Elementor/Elementor_Widget.php:124 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Settings"
 msgstr ""
 
@@ -316,58 +317,60 @@ msgstr ""
 msgid "Supercharge Your Website with Our Free Plugins — Trusted by 360,050+ Users"
 msgstr ""
 
-#: src/Admin/Dashboard/Dashboard.php:442
+#: src/Admin/Dashboard/Dashboard.php:443
 msgid "Help us make Real Testimonials even more awesome?"
 msgstr ""
 
-#: src/Admin/Dashboard/Dashboard.php:446
+#: src/Admin/Dashboard/Dashboard.php:447
 msgid "Allow us to collect non-sensitive diagnostic data to resolve problems faster and improve performance."
 msgstr ""
 
-#: src/Admin/Dashboard/Dashboard.php:451 dist/rtp-dashboard.js
+#: src/Admin/Dashboard/Dashboard.php:452 dist/rtp-dashboard.js
 msgid "Learn More"
 msgstr ""
 
-#: src/Admin/Dashboard/Dashboard.php:459
+#: src/Admin/Dashboard/Dashboard.php:460
 msgid "Accept & Close"
 msgstr ""
 
-#: src/Admin/Dashboard/Dashboard.php:603
+#: src/Admin/Dashboard/Dashboard.php:625
 msgid "Active"
 msgstr ""
 
-#: src/Admin/Dashboard/Dashboard.php:608
+#: src/Admin/Dashboard/Dashboard.php:630
 msgid "Activate"
 msgstr ""
 
-#: src/Admin/Dashboard/Dashboard.php:615
+#: src/Admin/Dashboard/Dashboard.php:637
 msgid "Install Now"
 msgstr ""
 
 #. translators: %s: plugin name
-#: src/Admin/Dashboard/Dashboard.php:621
+#: src/Admin/Dashboard/Dashboard.php:643
 #, php-format
 msgid "More information about %s"
 msgstr ""
 
-#: src/Admin/Dashboard/Dashboard.php:622
+#: src/Admin/Dashboard/Dashboard.php:644
 msgid "More Details"
 msgstr ""
 
-#: src/Admin/Dashboard/Dashboard.php:652
+#: src/Admin/Dashboard/Dashboard.php:674
 msgid "Version:"
 msgstr ""
 
-#: src/Admin/Dashboard/Dashboard.php:661
-msgid "+ Active Installations"
+#. translators: %s: number of active installations.
+#: src/Admin/Dashboard/Dashboard.php:685
+#, php-format
+msgid "%s+ Active Installations"
 msgstr ""
 
-#: src/Admin/Dashboard/Dashboard.php:669
+#: src/Admin/Dashboard/Dashboard.php:694
 msgid "Last Updated:"
 msgstr ""
 
 #. translators: %s: time ago
-#: src/Admin/Dashboard/Dashboard.php:674
+#: src/Admin/Dashboard/Dashboard.php:699
 #, php-format
 msgid "%s ago"
 msgstr ""
@@ -398,7 +401,8 @@ msgstr ""
 #: src/Admin/Dashboard/SavedTemplates.php:59
 #: src/Admin/Dashboard/SavedTemplates.php:61
 #: src/Admin/Dashboard/SavedTemplates.php:62
-#: src/Admin/PageBuilders/Beaver/Beaver_Builder.php:139 dist/rtp-dashboard.js
+#: src/Admin/PageBuilders/Beaver/Beaver_Builder.php:139 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Saved Templates"
 msgstr ""
 
@@ -407,7 +411,7 @@ msgstr ""
 #: src/Admin/PageBuilders/Divi/Divi_Builder.php:106
 #: src/Admin/PageBuilders/Elementor/Elementor_Widget.php:132
 #: src/Admin/PageBuilders/Oxygen/Oxygen_Builder.php:214
-#: src/Admin/PageBuilders/WPBakery/WPBakery_Builder.php:50
+#: src/Admin/PageBuilders/WPBakery/WPBakery_Builder.php:50 dist/rtp-blocks.js
 #: dist/rtp-dashboard.js
 msgid "Saved Template"
 msgstr ""
@@ -476,8 +480,13 @@ msgstr ""
 msgid "Real Testimonial Shortcode(s)"
 msgstr ""
 
+#: src/Admin/ElementAddons/Shortcode_Widget.php:137
+#: src/Admin/ElementAddons_Deprecated/Shortcode_Widget_Deprecated.php:152
+msgid "Select a shortcode"
+msgstr ""
+
 #: src/Admin/ElementAddons_Deprecated/Shortcode_Widget_Deprecated.php:48
-msgid "Real Testimonial Deprecated"
+msgid "Real Testimonials (Deprecated)"
 msgstr ""
 
 #: src/Admin/PageBuilders/Base/Base_Page_Builder.php:49
@@ -486,6 +495,7 @@ msgstr ""
 
 #: src/Admin/PageBuilders/Base/Base_Page_Builder.php:54
 #: src/Admin/PageBuilders/Divi/Divi_Builder.php:145
+#: src/Admin/PageBuilders/Divi5/server/rest-api.php:94
 #: src/Admin/PageBuilders/WPBakery/WPBakery_Builder.php:196
 msgid "Template not found or not published"
 msgstr ""
@@ -548,6 +558,10 @@ msgstr ""
 msgid "Template not found or not published."
 msgstr ""
 
+#: src/Admin/PageBuilders/Divi5/server/rest-api.php:82
+msgid "Invalid template ID"
+msgstr ""
+
 #: src/Admin/PageBuilders/Elementor/Elementor_Widget.php:237
 msgid "Edit This Template"
 msgstr ""
@@ -564,6 +578,16 @@ msgstr ""
 msgid "Template content is empty"
 msgstr ""
 
+#: src/Admin/Views/Framework/Classes/metabox.class.php:298
+#: src/Admin/Views/Framework/configs/form.php:113
+msgid "Live Preview"
+msgstr ""
+
+#: src/Admin/Views/Framework/Classes/metabox.class.php:314
+#: src/Admin/Views/Framework/Classes/metabox.class.php:403
+msgid "Show Preview"
+msgstr ""
+
 #: src/Admin/Views/Framework/Classes/metabox.class.php:393
 #: src/Admin/Views/Framework/Classes/options.class.php:856
 #: src/Admin/Views/Framework/fields/button_set/button_set.php:83
@@ -576,7 +600,7 @@ msgstr ""
 
 #: src/Admin/Views/Framework/Classes/metabox.class.php:410
 #: src/Admin/Views/Framework/Classes/options.class.php:759
-#: src/Admin/Views/Framework/Classes/options.class.php:881
+#: src/Admin/Views/Framework/Classes/options.class.php:881 dist/rtp-blocks.js
 #: dist/rtp-dashboard.js
 msgid "Reset"
 msgstr ""
@@ -585,13 +609,13 @@ msgstr ""
 msgid "update post"
 msgstr ""
 
-#: src/Admin/Views/Framework/Classes/metabox.class.php:411
+#: src/Admin/Views/Framework/Classes/metabox.class.php:411 dist/rtp-blocks.js
 #: dist/rtp-dashboard.js
 msgid "Cancel"
 msgstr ""
 
-#: src/Admin/Views/Framework/Classes/metabox.class.php:558
-#: src/Admin/Views/Framework/Classes/metabox.class.php:596
+#: src/Admin/Views/Framework/Classes/metabox.class.php:562
+#: src/Admin/Views/Framework/Classes/metabox.class.php:600
 msgid "You do not have permission to preview."
 msgstr ""
 
@@ -655,28 +679,30 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:494
+#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:503
 msgid "Are you sure?"
 msgstr ""
 
-#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:495
-msgid "Please enter or more characters"
+#. translators: %s: minimum number of characters.
+#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:505
+#, php-format
+msgid "Please enter %s or more characters"
 msgstr ""
 
-#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:496
+#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:506
 msgid "Searching..."
 msgstr ""
 
-#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:497
+#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:507
 msgid "No results found."
 msgstr ""
 
-#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:569
+#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:579
 msgid "Oops! Not allowed."
 msgstr ""
 
-#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:646
-#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:649
+#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:656
+#: src/Admin/Views/Framework/Classes/SPFTESTIMONIAL.php:659
 msgid "Field not found!"
 msgstr ""
 
@@ -695,6 +721,8 @@ msgstr ""
 #: src/Admin/Views/Framework/configs/form.php:207
 #: src/Admin/Views/Framework/configs/metaboxs.php:1002
 #: src/Admin/Views/Framework/configs/metaboxs.php:2514
+#: src/Blocks/Includes/block-attributes.php:221 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Full Name"
 msgstr ""
 
@@ -702,6 +730,8 @@ msgstr ""
 #: src/Admin/Views/Framework/configs/form.php:242
 #: src/Admin/Views/Framework/configs/form.php:249
 #: src/Admin/Views/Framework/configs/metaboxs.php:2552
+#: src/Blocks/Includes/block-attributes.php:234 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "E-mail Address"
 msgstr ""
 
@@ -709,7 +739,8 @@ msgstr ""
 #: src/Admin/Views/Framework/configs/form.php:284
 #: src/Admin/Views/Framework/configs/form.php:291
 #: src/Admin/Views/Framework/configs/metaboxs.php:1037
-#: src/Admin/Views/Framework/configs/metaboxs.php:2520 dist/rtp-blocks.js
+#: src/Admin/Views/Framework/configs/metaboxs.php:2520
+#: src/Blocks/Includes/block-attributes.php:247 dist/rtp-blocks.js
 #: dist/rtp-dashboard.js
 msgid "Designation"
 msgstr ""
@@ -717,7 +748,8 @@ msgstr ""
 #: src/Admin/Views/Framework/configs/form.php:73
 #: src/Admin/Views/Framework/configs/form.php:325
 #: src/Admin/Views/Framework/configs/form.php:332
-#: src/Admin/Views/Framework/configs/metaboxs.php:849 dist/rtp-blocks.js
+#: src/Admin/Views/Framework/configs/metaboxs.php:849
+#: src/Blocks/Includes/block-attributes.php:273 dist/rtp-blocks.js
 #: dist/rtp-dashboard.js
 msgid "Testimonial Title"
 msgstr ""
@@ -732,7 +764,7 @@ msgstr ""
 
 #: src/Admin/Views/Framework/configs/form.php:75
 #: src/Admin/Views/Framework/configs/form.php:477
-#: src/Includes/TestimonialFree.php:300 dist/rtp-blocks.js
+#: src/Includes/TestimonialFree.php:301 dist/rtp-blocks.js
 #: dist/rtp-dashboard.js
 msgid "Image"
 msgstr ""
@@ -780,10 +812,6 @@ msgstr ""
 msgid "To access more fields, %1$sGet Pro Now!%2$s"
 msgstr ""
 
-#: src/Admin/Views/Framework/configs/form.php:113
-msgid "Live Preview"
-msgstr ""
-
 #: src/Admin/Views/Framework/configs/form.php:173
 msgid "Form Options"
 msgstr ""
@@ -799,6 +827,7 @@ msgstr ""
 #: src/Admin/Views/Framework/configs/form.php:406
 #: src/Admin/Views/Framework/configs/form.php:482
 #: src/Admin/Views/Framework/configs/form.php:519 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Label"
 msgstr ""
 
@@ -816,6 +845,7 @@ msgstr ""
 #: src/Admin/Views/Framework/configs/form.php:296
 #: src/Admin/Views/Framework/configs/form.php:337
 #: src/Admin/Views/Framework/configs/form.php:413 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Placeholder"
 msgstr ""
 
@@ -838,6 +868,7 @@ msgid "After"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/form.php:223
+#: src/Blocks/Includes/block-attributes.php:223
 msgid "What is your full name?"
 msgstr ""
 
@@ -848,14 +879,17 @@ msgstr ""
 #: src/Admin/Views/Framework/configs/form.php:463
 #: src/Admin/Views/Framework/configs/form.php:500
 #: src/Admin/Views/Framework/configs/form.php:526 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Required"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/form.php:265
+#: src/Blocks/Includes/block-attributes.php:236
 msgid "What is your e-mail address?"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/form.php:307
+#: src/Blocks/Includes/block-attributes.php:249
 msgid "What is your designation?"
 msgstr ""
 
@@ -886,10 +920,14 @@ msgid "Words"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/form.php:382
-msgid "A headline  or tagline for your testimonial."
+#: src/Blocks/Includes/block-attributes.php:275 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
+msgid "A headline or tagline for your testimonial."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/form.php:458
+#: src/Blocks/Includes/block-attributes.php:293 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "What do you think about us?"
 msgstr ""
 
@@ -910,7 +948,8 @@ msgid "Type submit button label."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/form.php:521
-#: src/Blocks/BlockTypes/TestimonialSubmissionForm.php:416
+#: src/Blocks/BlockTypes/TestimonialSubmissionForm.php:423
+#: src/Blocks/Includes/block-attributes.php:339
 msgid "Submit Testimonial"
 msgstr ""
 
@@ -983,6 +1022,7 @@ msgid "Set a label for the required notice."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/form.php:574
+#: src/Blocks/Includes/block-attributes.php:371
 msgid "Red asterisk fields are required."
 msgstr ""
 
@@ -1019,6 +1059,7 @@ msgid "Set a submission success message."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/form.php:599
+#: src/Blocks/Includes/block-attributes.php:373
 msgid "Thank you! Your testimonial is currently waiting to be approved."
 msgstr ""
 
@@ -1031,6 +1072,7 @@ msgid "Set a submission error message."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/form.php:608
+#: src/Blocks/Includes/block-attributes.php:374
 msgid "We encountered an issue while processing your testimonial."
 msgstr ""
 
@@ -1087,11 +1129,12 @@ msgstr ""
 #: src/Admin/Views/Framework/configs/form.php:646
 #: src/Admin/Views/Framework/configs/metaboxs.php:979
 #: src/Admin/Views/Framework/configs/metaboxs.php:1459 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Popup"
 msgstr ""
 
-#: src/Admin/Views/Framework/configs/form.php:656 dist/rtp-dashboard.js
-#: dist/rtp-blocks.js
+#: src/Admin/Views/Framework/configs/form.php:656 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Ajax Form Submission"
 msgstr ""
 
@@ -1209,10 +1252,12 @@ msgid "Choose a testimonial form layout."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/form.php:873 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Style One"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/form.php:877 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Style Two"
 msgstr ""
 
@@ -1230,7 +1275,9 @@ msgid "width"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/form.php:894
+#: src/Admin/Views/Framework/configs/metaboxs.php:1550
 #: src/Admin/Views/Framework/fields/border/border.php:58 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Width"
 msgstr ""
 
@@ -1278,7 +1325,7 @@ msgid "Unlock Pro Feature"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:95
-#: src/Includes/TestimonialFree.php:258
+#: src/Includes/TestimonialFree.php:259
 msgid "Layout"
 msgstr ""
 
@@ -1301,6 +1348,7 @@ msgid "General Settings"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:218 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Columns"
 msgstr ""
 
@@ -1318,6 +1366,16 @@ msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:235
 msgid "Space Between Testimonials"
+msgstr ""
+
+#: src/Admin/Views/Framework/configs/metaboxs.php:240 dist/rtp-blocks.js
+msgid "Vertical Gap"
+msgstr ""
+
+#: src/Admin/Views/Framework/configs/metaboxs.php:241
+#: src/Admin/Views/Framework/configs/metaboxs.php:1180 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
+msgid "Gap"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:254 dist/rtp-blocks.js
@@ -1360,18 +1418,19 @@ msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:297
 #: src/Admin/Views/Framework/configs/metaboxs.php:2648
-#: src/Includes/TestimonialFree.php:260 src/Includes/TestimonialFree.php:304
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: src/Includes/TestimonialFree.php:261 src/Includes/TestimonialFree.php:305
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Date"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:301
-#: src/Includes/TestimonialFree.php:299 dist/rtp-dashboard.js
-#: dist/rtp-blocks.js
+#: src/Includes/TestimonialFree.php:300 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Title"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:305 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Modified"
 msgstr ""
 
@@ -1430,7 +1489,7 @@ msgid "Ajax Live Filter (Pro)"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:365
-#: src/Includes/TestimonialFree.php:207
+#: src/Includes/TestimonialFree.php:206
 msgid "Live Demo"
 msgstr ""
 
@@ -1445,7 +1504,9 @@ msgstr ""
 #: src/Admin/Views/Framework/configs/metaboxs.php:387
 #: src/Admin/Views/Framework/configs/metaboxs.php:1058
 #: src/Admin/Views/Framework/configs/metaboxs.php:1064
-#: src/Admin/Views/Framework/configs/metaboxs.php:2526 dist/rtp-blocks.js
+#: src/Admin/Views/Framework/configs/metaboxs.php:2526
+#: src/Blocks/Includes/block-attributes.php:260 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Star Rating"
 msgstr ""
 
@@ -1564,6 +1625,7 @@ msgstr ""
 #: src/Admin/Views/Framework/configs/metaboxs.php:1359
 #: src/Admin/Views/Framework/configs/metaboxs.php:1616
 #: src/Admin/Views/Framework/configs/metaboxs.php:1618 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Margin"
 msgstr ""
 
@@ -1786,8 +1848,8 @@ msgid "Show/Hide average rating."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:822
-#: src/Admin/Views/Framework/configs/metaboxs.php:824 dist/rtp-dashboard.js
-#: dist/rtp-blocks.js
+#: src/Admin/Views/Framework/configs/metaboxs.php:824 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Ajax Testimonial Search"
 msgstr ""
 
@@ -1827,6 +1889,7 @@ msgid "Choose content display type."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:898 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Full"
 msgstr ""
 
@@ -1944,10 +2007,6 @@ msgstr ""
 msgid "Set a size for the rating icon."
 msgstr ""
 
-#: src/Admin/Views/Framework/configs/metaboxs.php:1180 dist/rtp-blocks.js
-msgid "Gap"
-msgstr ""
-
 #: src/Admin/Views/Framework/configs/metaboxs.php:1181
 msgid "Set a gap between the rating icons."
 msgstr ""
@@ -2003,7 +2062,7 @@ msgid "Image Shape"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:1249
-msgid "Choose a image shape."
+msgid "Choose an image shape."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:1254
@@ -2028,6 +2087,7 @@ msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:1286
 #: src/Admin/Views/Framework/configs/metaboxs.php:1288 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Padding"
 msgstr ""
 
@@ -2146,10 +2206,11 @@ msgid "Video Play Mode"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:1456
-msgid "Select a mode video play."
+msgid "Select a video play mode."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:1458 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Inline"
 msgstr ""
 
@@ -2218,6 +2279,15 @@ msgstr ""
 msgid "Choose icon color type."
 msgstr ""
 
+#: src/Admin/Views/Framework/configs/metaboxs.php:1573 dist/rtp-blocks.js
+msgid "Original"
+msgstr ""
+
+#: src/Admin/Views/Framework/configs/metaboxs.php:1574 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
+msgid "Custom"
+msgstr ""
+
 #: src/Admin/Views/Framework/configs/metaboxs.php:1583
 msgid "Set social icon color."
 msgstr ""
@@ -2267,7 +2337,7 @@ msgid "AutoPlay Delay Time"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:1688
-msgid "Set autoplay delay or interval time. The amount of time to delay between automatically cycling a testimonial item. e.g. 1000 milliseconds(ms) = 1 second."
+msgid "Set autoplay delay or interval time. The amount of time to delay between automatically cycling a testimonial item. e.g. 1000 milliseconds (ms) = 1 second."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:1694
@@ -2285,7 +2355,7 @@ msgid "Set pagination speed in millisecond."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:1706
-msgid "Set carousel scrolling speed. e.g. 1000 milliseconds(ms) = 1 second."
+msgid "Set carousel scrolling speed. e.g. 1000 milliseconds (ms) = 1 second."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:1717 dist/rtp-blocks.js
@@ -2313,6 +2383,7 @@ msgid "Select a transition effect or animation."
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:1748 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Slide"
 msgstr ""
 
@@ -2807,6 +2878,7 @@ msgid "Text"
 msgstr ""
 
 #: src/Admin/Views/Framework/configs/metaboxs.php:2645 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Number"
 msgstr ""
 
@@ -3082,8 +3154,45 @@ msgstr ""
 msgid "height"
 msgstr ""
 
+#: src/Admin/Views/Framework/fields/heading/heading.php:45
+#: src/Includes/TestimonialFree.php:207 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
+msgid "Documentation"
+msgstr ""
+
+#: src/Admin/Views/Framework/fields/heading/heading.php:45
+msgid "Check out our documentation and more information about what you can do with the Real Testimonials."
+msgstr ""
+
+#: src/Admin/Views/Framework/fields/heading/heading.php:45
+msgid "Browse Docs"
+msgstr ""
+
+#: src/Admin/Views/Framework/fields/heading/heading.php:45
+msgid "Need Help or Missing a Feature?"
+msgstr ""
+
+#: src/Admin/Views/Framework/fields/heading/heading.php:45
+msgid "Feel free to get help from our friendly support team or request a new feature if needed. We appreciate your suggestions to make the plugin better."
+msgstr ""
+
+#: src/Admin/Views/Framework/fields/heading/heading.php:45
+#: dist/rtp-dashboard.js
+msgid "Get Help"
+msgstr ""
+
+#: src/Admin/Views/Framework/fields/heading/heading.php:45
+#: dist/rtp-dashboard.js
+msgid "Request a Feature"
+msgstr ""
+
 #: src/Admin/Views/Framework/fields/icon/icon.php:50
 msgid "Remove Icon"
+msgstr ""
+
+#: src/Admin/Views/Framework/fields/image_select/image_select.php:80
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
+msgid "Demo"
 msgstr ""
 
 #: src/Admin/Views/Framework/fields/image_sizes/image_sizes.php:84
@@ -3120,51 +3229,75 @@ msgstr ""
 msgid "You cannot remove more."
 msgstr ""
 
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:49
+#, php-format
+msgid "To display your testimonial view, add the following shortcode to your post, custom post types, page, widget, or block editor. If you are adding the testimonial view to your theme files, additionally include the surrounding PHP code, %1$ssee how%2$s."
+msgstr ""
+
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:52
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:59
+#: src/Includes/TestimonialFree.php:282
+msgid "Shortcode Copied to Clipboard!"
+msgstr ""
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:56
+#, php-format
+msgid "To display the Testimonial Form, copy and paste this shortcode into your post, page, custom post, block editor, or page builder. %1$sLearn how%2$s to include it in your template file."
+msgstr ""
+
 #. translators: 1: start span tag, 2: close tag.
-#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:55
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:65
 #, php-format
 msgid "Additional Features in %1$sPRO%2$s"
 msgstr ""
 
 #. translators: 1: start bold tag, 2: close tag.
-#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:62
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:72
 msgid "The Pro version includes additional features such as:"
 msgstr ""
 
-#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:68
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:78
 msgid "15+ Testimonial Layouts"
 msgstr ""
 
-#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:69
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:79
 msgid "Advanced Query Builder "
 msgstr ""
 
-#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:70
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:80
 msgid "Automate Filtering & Publishing "
 msgstr ""
 
-#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:71
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:81
 msgid "Ajax Live Filter by Star Ratings"
 msgstr ""
 
-#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:72
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:82
 msgid "Create Testimonial Forms"
 msgstr ""
 
-#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:73
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:83
 msgid "Collect Video Testimonials"
 msgstr ""
 
-#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:74
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:84
 msgid "Manage Unlimited Showcases"
 msgstr ""
 
-#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:75
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:85
 msgid "140+ Intuitive Customizations"
 msgstr ""
 
-#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:80
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:90
 msgid "Upgrade to Pro Now"
+msgstr ""
+
+#. translators: 1: opening strong tag, 2: closing strong tag.
+#: src/Admin/Views/Framework/fields/shortcode/shortcode.php:98
+#, php-format
+msgid "Real Testimonials has seamless integration with Gutenberg, Classic Editor, %1$sElementor, Divi,%2$s Bricks, Beaver, Oxygen, WPBakery Builder, etc."
 msgstr ""
 
 #: src/Admin/Views/Framework/fields/switcher/switcher.php:44
@@ -3317,27 +3450,24 @@ msgid "Custom Style"
 msgstr ""
 
 #: src/Admin/Views/Framework/functions/actions.php:29
-#: src/Admin/Views/Framework/functions/actions.php:76
-#: src/Admin/Views/Framework/functions/actions.php:111
-#: src/Admin/Views/Framework/functions/actions.php:142
-#: src/Admin/Views/Framework/functions/actions.php:168
+#: src/Admin/Views/Framework/functions/actions.php:80
+#: src/Admin/Views/Framework/functions/actions.php:110
 msgid "Error: Invalid nonce verification."
 msgstr ""
 
-#: src/Admin/Views/Framework/functions/actions.php:80
-#: src/Admin/Views/Framework/functions/actions.php:115
-msgid "Error: Invalid key."
+#: src/Admin/Views/Framework/functions/actions.php:73
+msgid "Error: Insufficient permissions."
 msgstr ""
 
-#: src/Admin/Views/Framework/functions/actions.php:119
-msgid "Error: The response is not a valid JSON response."
+#: src/Admin/Views/Framework/functions/actions.php:84
+msgid "Error: Unknown options."
 msgstr ""
 
-#: src/Admin/Views/Framework/functions/actions.php:172
+#: src/Admin/Views/Framework/functions/actions.php:114
 msgid "Error: Invalid term ID."
 msgstr ""
 
-#: src/Admin/Views/Framework/functions/actions.php:178
+#: src/Admin/Views/Framework/functions/actions.php:120
 msgid "Error: You do not have permission to do that."
 msgstr ""
 
@@ -3357,8 +3487,28 @@ msgstr ""
 msgid "Please enter a valid URL."
 msgstr ""
 
-#: src/Admin/Views/Notices/ShapedPlugin_Offer_Banner.php:160
-msgid "Unauthorized"
+#. translators: %s: plugin name in bold.
+#: src/Admin/Views/Notices/Testimonial_Review.php:76
+#, php-format
+msgid "Enjoying %s?"
+msgstr ""
+
+#. translators: 1: plugin name in bold, 2: WordPress.org review link.
+#: src/Admin/Views/Notices/Testimonial_Review.php:81
+#, php-format
+msgid "We hope you had a wonderful experience using %1$s. Please take a moment to leave a review on %2$s? Your positive review will help us improve. Thank you! 😊"
+msgstr ""
+
+#: src/Admin/Views/Notices/Testimonial_Review.php:88
+msgid "Ok, you deserve ★★★★★"
+msgstr ""
+
+#: src/Admin/Views/Notices/Testimonial_Review.php:89
+msgid "Nope, maybe later"
+msgstr ""
+
+#: src/Admin/Views/Notices/Testimonial_Review.php:91
+msgid "Never show again"
 msgstr ""
 
 #: src/Admin/Views/TFREE_Widget.php:35
@@ -3385,7 +3535,11 @@ msgstr ""
 msgid "click here"
 msgstr ""
 
-#: src/Blocks/API/APIHelper.php:62
+#: src/Blocks/API/APIHelper.php:44
+msgid "This form could not be verified. Please reload the page and try again."
+msgstr ""
+
+#: src/Blocks/API/APIHelper.php:77
 msgid "Submitted successfully."
 msgstr ""
 
@@ -3402,21 +3556,47 @@ msgid "Pro Blocks"
 msgstr ""
 
 #: src/Blocks/BlockTypes/AjaxPagination.php:52
+#: src/Blocks/Includes/block-attributes.php:160
 msgid "Load More"
 msgstr ""
 
-#: src/Blocks/BlockTypes/AjaxPagination.php:55 dist/rtp-blocks.js
+#: src/Blocks/BlockTypes/AjaxPagination.php:55
+#: src/Blocks/Includes/block-attributes.php:162 dist/rtp-blocks.js
 #: dist/rtp-dashboard.js
 msgid "Prev"
 msgstr ""
 
-#: src/Blocks/BlockTypes/AjaxPagination.php:56 dist/rtp-blocks.js
+#: src/Blocks/BlockTypes/AjaxPagination.php:56
+#: src/Blocks/Includes/block-attributes.php:163 dist/rtp-blocks.js
 #: dist/rtp-dashboard.js
 msgid "Next"
 msgstr ""
 
 #: src/Blocks/BlockTypes/AjaxPagination.php:59
+#: src/Blocks/Includes/block-attributes.php:161
 msgid "No more testimonial"
+msgstr ""
+
+#: src/Blocks/BlockTypes/ShortcodeBlock.php:135 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
+msgctxt "block title"
+msgid "Classic View Shortcode"
+msgstr ""
+
+#: src/Blocks/BlockTypes/ShortcodeBlock.php:136 dist/rtp-blocks.js
+msgctxt "block description"
+msgid "Insert a saved testimonial view (shortcode) into your page."
+msgstr ""
+
+#: src/Blocks/BlockTypes/ShortcodeFormBlock.php:136 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
+msgctxt "block title"
+msgid "Classic Form Shortcode"
+msgstr ""
+
+#: src/Blocks/BlockTypes/ShortcodeFormBlock.php:137 dist/rtp-blocks.js
+msgctxt "block description"
+msgid "Insert a saved testimonial submission form (shortcode) into your page."
 msgstr ""
 
 #: src/Blocks/BlockTypes/TestimonialSubmissionForm.php:88
@@ -3427,8 +3607,24 @@ msgstr ""
 msgid "We encountered an issue processing your testimonial."
 msgstr ""
 
+#. translators: 1: words typed, 2: word limit.
+#. translators: Testimonial form length counter. 1: number of words typed, 2: the word limit.
+#: src/Blocks/BlockTypes/TestimonialSubmissionForm.php:219
+#: src/Frontend/Helper.php:353
+#, php-format
+msgid "%1$s words out of %2$s"
+msgstr ""
+
+#. translators: 1: characters typed, 2: character limit.
+#. translators: Testimonial form length counter. 1: number of characters typed, 2: the character limit.
+#: src/Blocks/BlockTypes/TestimonialSubmissionForm.php:222
+#: src/Frontend/Helper.php:349
+#, php-format
+msgid "%1$s characters out of %2$s"
+msgstr ""
+
 #. translators: %d: star number
-#: src/Blocks/BlockTypes/TestimonialSubmissionForm.php:280
+#: src/Blocks/BlockTypes/TestimonialSubmissionForm.php:287
 #, php-format
 msgid "%d star"
 msgid_plural "%d stars"
@@ -3506,6 +3702,24 @@ msgstr ""
 msgid "Describe the block you want to create."
 msgstr ""
 
+#: src/Blocks/Includes/block-attributes.php:262 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
+msgid "Select a star rating from 1 to 5 stars."
+msgstr ""
+
+#: src/Blocks/Includes/block-attributes.php:291 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
+msgid "Testimonial Text"
+msgstr ""
+
+#: src/Blocks/Includes/block-attributes.php:307
+msgid "By submitting, you agree to our "
+msgstr ""
+
+#: src/Blocks/Includes/block-attributes.php:308
+msgid "Terms and Conditions."
+msgstr ""
+
 #: src/Blocks/Includes/ReadyPatterns.php:126
 msgid "Item has been removed from wishlist."
 msgstr ""
@@ -3548,16 +3762,36 @@ msgstr ""
 msgid "Client Image"
 msgstr ""
 
-#: src/Frontend/Helper.php:320
+#: src/Frontend/Helper.php:322
 msgid "No testimonials found"
 msgstr ""
 
-#: src/Frontend/Views/partials/submit-form.php:103
+#: src/Frontend/Views/partials/submit-form.php:80
 msgid "Our site is protected!"
 msgstr ""
 
+#: src/Frontend/Views/templates/form/rating.php:27
+msgid "Five Stars"
+msgstr ""
+
+#: src/Frontend/Views/templates/form/rating.php:29
+msgid "Four Stars"
+msgstr ""
+
+#: src/Frontend/Views/templates/form/rating.php:32
+msgid "Three Stars"
+msgstr ""
+
+#: src/Frontend/Views/templates/form/rating.php:35
+msgid "Two Stars"
+msgstr ""
+
+#: src/Frontend/Views/templates/form/rating.php:38
+msgid "One Star"
+msgstr ""
+
 #: src/Includes/Import_Export.php:106
-#: src/Includes/Import_Export.php:359
+#: src/Includes/Import_Export.php:384
 msgid "Nonce verification failed!"
 msgstr ""
 
@@ -3565,19 +3799,23 @@ msgstr ""
 msgid "You do not have permission to export."
 msgstr ""
 
-#: src/Includes/Import_Export.php:368
+#: src/Includes/Import_Export.php:291
+msgid "Unsupported post type in the import file."
+msgstr ""
+
+#: src/Includes/Import_Export.php:393
 msgid "You do not have permission to import."
 msgstr ""
 
-#: src/Includes/Import_Export.php:375
+#: src/Includes/Import_Export.php:400
 msgid "Nothing to import."
 msgstr ""
 
-#: src/Includes/Import_Export.php:388
+#: src/Includes/Import_Export.php:413
 msgid "Invalid JSON data."
 msgstr ""
 
-#: src/Includes/Import_Export.php:397
+#: src/Includes/Import_Export.php:422
 msgid "The file does not contain any importable testimonials."
 msgstr ""
 
@@ -3589,23 +3827,24 @@ msgstr ""
 msgid "Go Pro!"
 msgstr ""
 
-#: src/Includes/TestimonialFree.php:206 dist/rtp-dashboard.js
-msgid "Docs"
+#: src/Includes/TestimonialFree.php:208
+msgid "Support"
 msgstr ""
 
-#: src/Includes/TestimonialFree.php:256
+#: src/Includes/TestimonialFree.php:257
 msgid "Slider Title"
 msgstr ""
 
-#: src/Includes/TestimonialFree.php:257 dist/rtp-dashboard.js
+#: src/Includes/TestimonialFree.php:258 dist/rtp-blocks.js
+#: dist/rtp-dashboard.js
 msgid "Shortcode"
 msgstr ""
 
-#: src/Includes/TestimonialFree.php:301
+#: src/Includes/TestimonialFree.php:302
 msgid "Name"
 msgstr ""
 
-#: src/Includes/TestimonialFree.php:302 dist/rtp-blocks.js
+#: src/Includes/TestimonialFree.php:303 dist/rtp-blocks.js
 #: dist/rtp-dashboard.js
 msgid "Rating"
 msgstr ""
@@ -3661,16 +3900,16 @@ msgstr ""
 msgid "Form draft updated."
 msgstr ""
 
-#: src/Includes/TFREE_Functions.php:122
-msgid "Made with"
+#. translators: 1: heart icon, 2: link to the ShapedPlugin team page.
+#: src/Includes/TFREE_Functions.php:119
+#, php-format
+msgid "Made with %1$s by the %2$s"
 msgstr ""
 
-#: src/Includes/TFREE_Functions.php:124
-msgid "by the"
-msgstr ""
-
+#. translators: %s: social profile links.
 #: src/Includes/TFREE_Functions.php:125
-msgid "Get Connected with"
+#, php-format
+msgid "Get Connected with %s"
 msgstr ""
 
 
@@ -3749,23 +3988,11 @@ msgid "Smart Brands for WooCommerce Pro helps you display product brands in an a
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid "The Most Powerful Testimonials plugin for WordPress from "
+msgid "The Most Powerful Testimonials plugin for WordPress from <span>Real Testimonials Team</span>"
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid "Real Testimonials Team"
-msgstr ""
-
-#: dist/rtp-dashboard.js
-msgid "At"
-msgstr ""
-
-#: dist/rtp-dashboard.js
-msgid "ShapedPlugin LLC,"
-msgstr ""
-
-#: dist/rtp-dashboard.js
-msgid "we have been looking for the best way to collect and display testimonials on WordPress sites. Unfortunately, we couldn't find any suitable plugin that met our needs. Hence, we set a simple goal: to develop a highly customizable and full-featured testimonials builder plugin to help businesses showcase customer reviews effectively."
+msgid "At <b>ShapedPlugin LLC,</b> we have been looking for the best way to collect and display testimonials on WordPress sites. Unfortunately, we couldn't find any suitable plugin that met our needs. Hence, we set a simple goal: to develop a highly customizable and full-featured testimonials builder plugin to help businesses showcase customer reviews effectively."
 msgstr ""
 
 #: dist/rtp-dashboard.js
@@ -3777,7 +4004,7 @@ msgid "Explore Real Testimonials"
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid "More About Us "
+msgid "More About Us"
 msgstr ""
 
 #: dist/rtp-dashboard.js
@@ -3837,15 +4064,7 @@ msgid "You’re Ready to Start Adding Testimonials"
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid "Add your first testimonial and start building your showcase. It only takes"
-msgstr ""
-
-#: dist/rtp-dashboard.js
-msgid " less than 30 seconds,"
-msgstr ""
-
-#: dist/rtp-dashboard.js
-msgid " and you can customize everything as you go."
+msgid "Add your first testimonial and start building your showcase. It only takes <b>less than 30 seconds,</b> and you can customize everything as you go."
 msgstr ""
 
 #: dist/rtp-dashboard.js
@@ -3873,18 +4092,14 @@ msgid "Explore all Patterns"
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid "Help us improve Real Testimonials and get useful tips by sharing non-sensitive diagnostic data. See "
+msgid "Help us improve Real Testimonials and get useful tips by sharing non-sensitive diagnostic data. See <link>what we collect.</link>"
 msgstr ""
 
-#: dist/rtp-dashboard.js
-msgid "what we collect."
-msgstr ""
-
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Use a Pattern"
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Build with AI"
 msgstr ""
 
@@ -3896,7 +4111,7 @@ msgstr ""
 msgid "Play the introduction video"
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Close"
 msgstr ""
 
@@ -3938,12 +4153,12 @@ msgstr ""
 msgid "Add it to a page or post"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "View"
 msgstr ""
 
 #. translators: %s: "Block", "Shortcode", "Form" or "Saved Template"
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 #, js-format
 msgid "%s:"
 msgstr ""
@@ -3970,7 +4185,7 @@ msgstr ""
 msgid "Filter by type"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Search"
 msgstr ""
 
@@ -4024,11 +4239,11 @@ msgstr ""
 msgid "Add to a Page"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Block"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Blocks"
 msgstr ""
 
@@ -4040,7 +4255,7 @@ msgstr ""
 msgid "Forms"
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "All"
 msgstr ""
 
@@ -4112,7 +4327,7 @@ msgstr ""
 msgid "Testimonial Submission Form (Inline)"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Popup Submission Form"
 msgstr ""
 
@@ -4132,11 +4347,11 @@ msgstr ""
 msgid "Custom Redirect After Submission"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Reviewer Social Profiles"
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Video Testimonials"
 msgstr ""
 
@@ -4184,7 +4399,7 @@ msgstr ""
 msgid "Custom CSS & JS"
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Entrance & Scroll Animations"
 msgstr ""
 
@@ -4232,7 +4447,7 @@ msgstr ""
 msgid "Get Real Testimonials Pro Today and Unlock all the Powerful Features"
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Upgrade to Pro Now!"
 msgstr ""
 
@@ -4248,11 +4463,11 @@ msgstr ""
 msgid "PRO"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "new"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "hot"
 msgstr ""
 
@@ -4261,15 +4476,7 @@ msgid "Upgrade To PRO & Enjoy Advanced Features!"
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid "Already, "
-msgstr ""
-
-#: dist/rtp-dashboard.js
-msgid "40,000+"
-msgstr ""
-
-#: dist/rtp-dashboard.js
-msgid " websites are using Real Testimonials to build trust with beautiful reviews, why won't you!"
+msgid "Already, <b>40,000+</b> websites are using Real Testimonials to build trust with beautiful reviews. Why not you?"
 msgstr ""
 
 #: dist/rtp-dashboard.js
@@ -4316,7 +4523,7 @@ msgstr ""
 msgid "This allows you to export and import testimonials easily for backup, migration, or transferring data between websites."
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Ready Patterns Library"
 msgstr ""
 
@@ -4324,7 +4531,7 @@ msgstr ""
 msgid "Access a large collection of pre-designed patterns to build layouts faster with consistent design quality."
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "SEO Schema Markup"
 msgstr ""
 
@@ -4372,7 +4579,7 @@ msgstr ""
 msgid "This automatically calculates and displays the average rating based on all submitted testimonial ratings."
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Reviewer Fallback Image"
 msgstr ""
 
@@ -4440,7 +4647,7 @@ msgstr ""
 msgid "This allows video testimonials to play in a popup or directly inline within the testimonial layout."
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Motion Effects"
 msgstr ""
 
@@ -4513,7 +4720,7 @@ msgid "White Label Branding"
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid "This allows you to replace Real Testimonial branding with your own brand name and logo for a fully customized client experience."
+msgid "This allows you to replace Real Testimonials branding with your own brand name and logo for a fully customized client experience."
 msgstr ""
 
 #: dist/rtp-dashboard.js
@@ -4548,36 +4755,36 @@ msgstr ""
 msgid "Upgrade now to access advanced features that build trust and turn visitors into customers."
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Upgrade to Pro"
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid "Module"
+msgid "Module enabled successfully"
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid "Integration"
+msgid "Module disabled successfully"
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid " enabled successfully"
+msgid "Integration enabled successfully"
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid " disabled successfully"
+msgid "Integration disabled successfully"
 msgstr ""
 
 #: dist/rtp-dashboard.js
 msgid "Upcoming"
 msgstr ""
 
-#: dist/rtp-dashboard.js
-msgid "Demo"
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
+msgid "Video"
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
-msgid "Video"
+#: dist/rtp-dashboard.js
+msgid "Docs"
 msgstr ""
 
 #: dist/rtp-dashboard.js
@@ -4628,11 +4835,11 @@ msgstr ""
 msgid "Bulk Action"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Delete"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Apply"
 msgstr ""
 
@@ -4656,7 +4863,7 @@ msgstr ""
 msgid "Loading templates…"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Retry"
 msgstr ""
 
@@ -4682,7 +4889,7 @@ msgstr ""
 msgid "Click to copy"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Copied!"
 msgstr ""
 
@@ -4712,7 +4919,7 @@ msgstr ""
 msgid "%1$d of %2$d ready"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Connected"
 msgstr ""
 
@@ -4720,7 +4927,7 @@ msgstr ""
 msgid "Not set up"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Primary"
 msgstr ""
 
@@ -4880,7 +5087,7 @@ msgstr ""
 msgid "Integrations"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "AI Configuration"
 msgstr ""
 
@@ -4936,7 +5143,7 @@ msgstr ""
 msgid "Enable only the Integrations you need to keep your site fast and optimized."
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Google Fonts"
 msgstr ""
 
@@ -5005,6 +5212,10 @@ msgid "Allow us to collect diagnostic data to resolve problems faster and improv
 msgstr ""
 
 #: dist/rtp-dashboard.js
+msgid "what we collect."
+msgstr ""
+
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Custom CSS"
 msgstr ""
 
@@ -5084,7 +5295,7 @@ msgstr ""
 msgid "Export File"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Import"
 msgstr ""
 
@@ -5153,34 +5364,22 @@ msgid "Good Evening"
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid "Welcome to"
+msgid "Welcome to <name>Real Testimonials!</name>"
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid "Thanks for installing Real Testimonials — This plugin gives you everything you need to create clean and interactive testimonial sections, without"
+msgid "Thanks for installing Real Testimonials — This plugin gives you everything you need to create clean and interactive testimonial sections, without <br/> touching a line of code."
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid "touching a line of code."
-msgstr ""
-
-#: dist/rtp-dashboard.js
-msgid "Get set up in minutes and start showcasing testimonials using"
-msgstr ""
-
-#: dist/rtp-dashboard.js
-msgid "15+ flexible blocks and 225+ ready-made patterns."
-msgstr ""
-
-#: dist/rtp-dashboard.js
-msgid "Packed with features, including:"
+msgid "Get set up in minutes and start showcasing testimonials using <b>15+ flexible blocks and 225+ ready-made patterns.</b> Packed with features, including:"
 msgstr ""
 
 #: dist/rtp-dashboard.js
 msgid "HOT"
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "YouTube video player"
 msgstr ""
 
@@ -5200,23 +5399,19 @@ msgstr ""
 msgid "Our Plugins"
 msgstr ""
 
-#: dist/rtp-dashboard.js
-msgid "You can use this shortcode anywhere and manage it from"
+#: dist/rtp-blocks.js
+msgid "You can use this shortcode anywhere and manage it from <a>Saved Templates.</a>"
 msgstr ""
 
-#: dist/rtp-dashboard.js
-msgid "Saved Templates."
-msgstr ""
-
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Shortcode copied"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Copy shortcode"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Previous"
 msgstr ""
 
@@ -5268,10 +5463,6 @@ msgstr ""
 msgid "Your Privacy is First "
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
-msgid "Documentation"
-msgstr ""
-
 #: dist/rtp-dashboard.js
 msgid "Technical Support"
 msgstr ""
@@ -5282,10 +5473,6 @@ msgstr ""
 
 #: dist/rtp-dashboard.js
 msgid "Public Roadmap"
-msgstr ""
-
-#: dist/rtp-dashboard.js
-msgid "Request a Feature"
 msgstr ""
 
 #: dist/rtp-dashboard.js
@@ -5317,14 +5504,10 @@ msgid "NEW!"
 msgstr ""
 
 #: dist/rtp-dashboard.js
-msgid "Get Help"
-msgstr ""
-
-#: dist/rtp-dashboard.js
 msgid "Latest Updates - Changelog"
 msgstr ""
 
-#: dist/rtp-dashboard.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Loading..."
 msgstr ""
 
@@ -5332,7 +5515,7 @@ msgstr ""
 msgid "View the changelog"
 msgstr ""
 
-#: dist/rtp-dashboard.js dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Pro"
 msgstr ""
 
@@ -5380,65 +5563,65 @@ msgid_plural "%d days ago"
 msgstr[0] ""
 msgstr[1] ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Reading your prompt"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Choosing a layout"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Designing the cards"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Applying styles"
 msgstr ""
 
 #. translators: 1: AI provider that failed, 2: AI provider to continue with.
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 #, js-format
 msgid "<strong>%1$s</strong> reached its limit before finishing. Continue with <strong>%2$s</strong> to get your result."
 msgstr ""
 
 #. translators: 1: AI provider that failed, 2: AI provider to continue with.
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 #, js-format
 msgid "<strong>%1$s</strong> returned an incomplete answer. Continue with <strong>%2$s</strong> to get your result."
 msgstr ""
 
 #. translators: 1: AI provider that failed, 2: AI provider to continue with.
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 #, js-format
 msgid "<strong>%1$s</strong> took too long to respond. Continue with <strong>%2$s</strong> to get your result."
 msgstr ""
 
 #. translators: 1: AI provider that failed, 2: AI provider to continue with.
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 #, js-format
 msgid "<strong>%1$s</strong> rejected the saved API key. Continue with <strong>%2$s</strong> to get your result."
 msgstr ""
 
 #. translators: 1: AI provider that failed, 2: AI provider to continue with.
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 #, js-format
 msgid "<strong>%1$s</strong> couldn't finish this request. Continue with <strong>%2$s</strong> to get your result."
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Limit reached"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Incomplete answer"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Timed out"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Key rejected"
 msgstr ""
 
@@ -5446,45 +5629,45 @@ msgstr ""
 msgid "Failed"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Describe the testimonial block you want to create."
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Block updated with AI."
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Block created with AI."
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Build Testimonial Showcase"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Applying…"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Update Showcase"
 msgstr ""
 
 #. translators: %s: block title
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 #, js-format
 msgid "Refine %s with AI"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Build Your Testimonial Showcase with AI"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Connect an AI provider to start building. Set it up in <strong>Real Testimonials > Settings ></strong> <link>AI Configuration</link> or use <connectors>WordPress Connectors</connectors>."
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Connect an AI provider to start building. Set it up in <strong>Real Testimonials > Settings ></strong> <link>AI Configuration</link>."
 msgstr ""
 
@@ -5492,23 +5675,23 @@ msgstr ""
 msgid "Continue"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "What should change?"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "What do you want to create?"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Make the cards dark with light text and show 4 per row"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "A testimonial carousel with 3 columns, white rounded cards, amber stars and autoplay every 5 seconds."
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Mention layout, content, motion and styling."
 msgstr ""
 
@@ -5517,60 +5700,60 @@ msgid "AI provider"
 msgstr ""
 
 #. translators: 1: AI provider label, 2: why its last request failed.
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 #, js-format
 msgid "%1$s (%2$s)"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "AI model"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Stop generating"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Refine with AI"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Autoplay Carousel"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Autoplay Slider"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Four-Column Grid"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Divided List"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Required Fields Form"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Try a starter"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Previous starters"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "More starters"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "The AI could not build a block from this prompt."
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Something went wrong while talking to the AI provider."
 msgstr ""
 
@@ -5578,7 +5761,7 @@ msgstr ""
 msgid "Items to Show Per Click"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Button"
 msgstr ""
 
@@ -5606,7 +5789,7 @@ msgstr ""
 msgid "Previous & Next"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Hover"
 msgstr ""
 
@@ -5614,7 +5797,7 @@ msgstr ""
 msgid "Hover & Active"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Background Color"
 msgstr ""
 
@@ -5630,11 +5813,11 @@ msgstr ""
 msgid "Advanced Settings"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Standard"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Coverflow"
 msgstr ""
 
@@ -5702,12 +5885,9 @@ msgstr ""
 msgid "Allow users to record and submit video testimonials directly from the frontend."
 msgstr ""
 
+#. translators: <blockTitle /> is the name of the Pro block.
 #: dist/rtp-blocks.js
-msgid "Unlock this premium"
-msgstr ""
-
-#: dist/rtp-blocks.js
-msgid "layout block with Pro"
+msgid "Unlock this premium <blockTitle /> layout block with Pro"
 msgstr ""
 
 #: dist/rtp-blocks.js
@@ -5755,10 +5935,10 @@ msgid "Read More, Quote Symbols & Content Length"
 msgstr ""
 
 #: dist/rtp-blocks.js
-msgid "Pro Updates & Support"
+msgid "Regular Updates & Priority Support"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Real Testimonials Pro"
 msgstr ""
 
@@ -5821,22 +6001,18 @@ msgid "You're viewing sample testimonials to preview the card design and layout.
 msgstr ""
 
 #: dist/rtp-blocks.js
-msgid "Add Your Testimonials"
-msgstr ""
-
-#: dist/rtp-blocks.js
-msgid "to display real customer feedback and build trust."
+msgid "<a>Add Your Testimonials</a> to display real customer feedback and build trust."
 msgstr ""
 
 #: dist/rtp-blocks.js
 msgid "Loading testimonials..."
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Flip"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Cube"
 msgstr ""
 
@@ -5861,19 +6037,11 @@ msgid "Let AI summarize reviews for faster decisions 🔥"
 msgstr ""
 
 #: dist/rtp-blocks.js
-msgid "Help visitors find reviews with instant search"
+msgid "Let visitors find any review fast with instant search and filters"
 msgstr ""
 
 #: dist/rtp-blocks.js
-msgid "Let visitors filter reviews by what matters to them"
-msgstr ""
-
-#: dist/rtp-blocks.js
-msgid "Match your brand with 10+ premium card designs"
-msgstr ""
-
-#: dist/rtp-blocks.js
-msgid "Choose from 3 eye-catching carousel styles"
+msgid "Match your brand with 10+ card designs and 3 carousel styles"
 msgstr ""
 
 #: dist/rtp-blocks.js
@@ -5881,11 +6049,15 @@ msgid "Hold attention with smooth sliding effects"
 msgstr ""
 
 #: dist/rtp-blocks.js
-msgid "Fit any space with vertical sliding layouts"
+msgid "Fit any space with vertical and partial slide views"
 msgstr ""
 
 #: dist/rtp-blocks.js
-msgid "Invite more swipes with partial slide view"
+msgid "Match your brand with 10+ premium card designs"
+msgstr ""
+
+#: dist/rtp-blocks.js
+msgid "Fit any space with vertical sliding layouts"
 msgstr ""
 
 #: dist/rtp-blocks.js
@@ -5917,10 +6089,6 @@ msgid "Zig Zag Orientation"
 msgstr ""
 
 #: dist/rtp-blocks.js
-msgid "Vertical Gap"
-msgstr ""
-
-#: dist/rtp-blocks.js
 msgid "Row Divider"
 msgstr ""
 
@@ -5936,7 +6104,7 @@ msgstr ""
 msgid "Divider Color"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Sliding Effects"
 msgstr ""
 
@@ -5944,11 +6112,11 @@ msgstr ""
 msgid "Display Direction"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Horizontal"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Vertical"
 msgstr ""
 
@@ -5960,7 +6128,7 @@ msgstr ""
 msgid "Column Gap"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Row"
 msgstr ""
 
@@ -5986,10 +6154,6 @@ msgstr ""
 
 #: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Live Frontend Filter"
-msgstr ""
-
-#: dist/rtp-blocks.js
-msgid "Unlock Pro Features"
 msgstr ""
 
 #: dist/rtp-blocks.js
@@ -6032,7 +6196,7 @@ msgstr ""
 msgid "Carousel Direction"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Adaptive Height"
 msgstr ""
 
@@ -6136,6 +6300,10 @@ msgstr ""
 msgid "Engage visitors with 6+ interactive hover effects"
 msgstr ""
 
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
+msgid "Span"
+msgstr ""
+
 #: dist/rtp-blocks.js
 msgid "Title Length"
 msgstr ""
@@ -6146,10 +6314,6 @@ msgstr ""
 
 #: dist/rtp-blocks.js
 msgid "Add Quote Symbol"
-msgstr ""
-
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
-msgid "Testimonial Text"
 msgstr ""
 
 #: dist/rtp-blocks.js
@@ -6177,23 +6341,15 @@ msgid "Image Resolution"
 msgstr ""
 
 #: dist/rtp-blocks.js
-msgid "Original"
-msgstr ""
-
-#: dist/rtp-blocks.js
 msgid "Thumbnail"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Large"
 msgstr ""
 
 #: dist/rtp-blocks.js
 msgid "Aspect Ratio"
-msgstr ""
-
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
-msgid "Custom"
 msgstr ""
 
 #: dist/rtp-blocks.js
@@ -6257,11 +6413,7 @@ msgid "Catch the eye with smooth motion that keeps visitors scrolling."
 msgstr ""
 
 #: dist/rtp-blocks.js
-msgid "Add modern scroll effects that grab attention"
-msgstr ""
-
-#: dist/rtp-blocks.js
-msgid "Control scroll direction for a natural flow"
+msgid "Grab attention with modern scroll effects in any direction"
 msgstr ""
 
 #: dist/rtp-blocks.js
@@ -6324,7 +6476,7 @@ msgstr ""
 msgid "Offset Y"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Height"
 msgstr ""
 
@@ -6356,7 +6508,7 @@ msgstr ""
 msgid "Card Design 6"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Layouts"
 msgstr ""
 
@@ -6372,7 +6524,7 @@ msgstr ""
 msgid "Reviewer Details"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Box Shadow"
 msgstr ""
 
@@ -6420,7 +6572,7 @@ msgstr ""
 msgid "Create a view now!"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Form Builder"
 msgstr ""
 
@@ -6490,7 +6642,7 @@ msgstr ""
 msgid "Form Display Type"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Google reCAPTCHA"
 msgstr ""
 
@@ -6562,7 +6714,7 @@ msgstr ""
 msgid "Required Color"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Focus"
 msgstr ""
 
@@ -6590,7 +6742,7 @@ msgstr ""
 msgid "Button Alignment"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Pending"
 msgstr ""
 
@@ -6678,15 +6830,15 @@ msgstr ""
 msgid "Error Message Color"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "List Design 1"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "List Design 2"
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "List Design 3"
 msgstr ""
 
@@ -6730,31 +6882,31 @@ msgstr ""
 msgid "Position"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Attachment"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "YouTube Video Link"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Overlay Color"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Adds a color overlay on top of the background"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Border Style"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Border Width"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Border Color"
 msgstr ""
 
@@ -6778,23 +6930,23 @@ msgstr ""
 msgid "Glow"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Shadow Type"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Reset to default"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Switch to presets"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Switch to custom"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Shadow Color"
 msgstr ""
 
@@ -6814,7 +6966,7 @@ msgstr ""
 msgid "Library"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Icon Source"
 msgstr ""
 
@@ -6826,11 +6978,11 @@ msgstr ""
 msgid "Categories"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Search icons..."
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Insert Icon"
 msgstr ""
 
@@ -6838,39 +6990,39 @@ msgstr ""
 msgid "Ready Patterns"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Select Video"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Change Video"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Select Lottie Animation"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Change Lottie Animation"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Select Image"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Change Image"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Collapsed"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Expanded"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Image Scale"
 msgstr ""
 
@@ -6878,23 +7030,27 @@ msgstr ""
 msgid "Fill"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Image Size"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Select Preset"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Pro Features"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
+msgid "Unlock Pro Features"
+msgstr ""
+
+#: dist/rtp-blocks.js
 msgid "Keep cards neat and easy to read with trimmed text and eye-catching quote symbols. <a>Unlock with Pro!</a>"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Show visitors your reviewers are real with verified badges and clickable designations. <a>Unlock with Pro!</a>"
 msgstr ""
 
@@ -6919,7 +7075,7 @@ msgid "Text Format"
 msgstr ""
 
 #. translators: %s: AI model name
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 #, js-format
 msgid "%s (Recommended)"
 msgstr ""
@@ -7001,6 +7157,30 @@ msgid "Testimonial Submission Form"
 msgstr ""
 
 #: dist/rtp-blocks.js dist/rtp-dashboard.js
+msgid "Your full name"
+msgstr ""
+
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
+msgid "Your email address"
+msgstr ""
+
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
+msgid "Your professional role"
+msgstr ""
+
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
+msgid "Write a short title that summarizes your testimonial."
+msgstr ""
+
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
+msgid "Write your testimonial here"
+msgstr ""
+
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
+msgid "Reviewer Photo"
+msgstr ""
+
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgid "Social Profile"
 msgstr ""
 
@@ -7012,7 +7192,7 @@ msgstr ""
 msgid "Custom Field"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Failed to fetch testimonials"
 msgstr ""
 
@@ -7028,15 +7208,15 @@ msgstr ""
 msgid "Something went wrong"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "We're sorry, but something went wrong while loading the design library."
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Error Details"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Try Again"
 msgstr ""
 
@@ -7048,47 +7228,47 @@ msgstr ""
 msgid "3x3 grid filled"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "No response received from server"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Failed to load patterns"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "An unexpected error occurred"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Failed to refresh patterns"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Failed to refresh data"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Failed to parse block data"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Invalid block data format"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "No blocks found in pattern"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Block editor is not available"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Failed to import pattern"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Failed to update wishlist"
 msgstr ""
 
@@ -7116,34 +7296,34 @@ msgstr ""
 msgid "Insert"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Preview width"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Close preview"
 msgstr ""
 
 #. translators: %s: pattern name
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 #, js-format
 msgid "Preview of %s"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Pattern preview"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "No preview available for this pattern."
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Loading preview…"
 msgstr ""
 
 #. translators: 1: current pattern position, 2: total patterns
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 #, js-format
 msgid "Patterns %1$d of %2$d"
 msgstr ""
@@ -7176,15 +7356,15 @@ msgstr ""
 msgid "No patterns found."
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "All Patterns"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "All Categories"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "No patterns available right now. Please check back later."
 msgstr ""
 
@@ -7216,23 +7396,15 @@ msgstr ""
 msgid "Patterns Library"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Choose Your Card Design"
 msgstr ""
 
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
+#: dist/rtp-blocks.js
 msgid "Select a design to display your testimonials. You can change it anytime."
 msgstr ""
 
 #: dist/rtp-blocks.js dist/rtp-dashboard.js
-msgid "Start with Ready Patterns"
-msgstr ""
-
-#: dist/rtp-blocks.js dist/rtp-dashboard.js
-msgid "Skip for Now"
-msgstr ""
-
-#: dist/rtp-blocks.js
 msgctxt "block title"
 msgid "Ajax Pagination"
 msgstr ""
@@ -7242,7 +7414,7 @@ msgctxt "block description"
 msgid "Load testimonials with seamless Ajax pagination."
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgctxt "block title"
 msgid "Carousel"
 msgstr ""
@@ -7252,7 +7424,7 @@ msgctxt "block description"
 msgid "Display testimonials in a rotating carousel layout."
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgctxt "block title"
 msgid "Grid"
 msgstr ""
@@ -7262,27 +7434,7 @@ msgctxt "block description"
 msgid "Display testimonials evenly in a responsive multi-column grid."
 msgstr ""
 
-#: dist/rtp-blocks.js
-msgctxt "block title"
-msgid "Classic Form Shortcode"
-msgstr ""
-
-#: dist/rtp-blocks.js
-msgctxt "block description"
-msgid "Insert a saved testimonial submission form (shortcode) into your page."
-msgstr ""
-
-#: dist/rtp-blocks.js
-msgctxt "block title"
-msgid "Classic View Shortcode"
-msgstr ""
-
-#: dist/rtp-blocks.js
-msgctxt "block description"
-msgid "Insert a saved testimonial view (shortcode) into your page."
-msgstr ""
-
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgctxt "block title"
 msgid "Slider"
 msgstr ""
@@ -7302,7 +7454,7 @@ msgctxt "block description"
 msgid "Container block for testimonials with navigation and pagination controls."
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgctxt "block title"
 msgid "Testimonial Submission Form"
 msgstr ""
@@ -7312,7 +7464,7 @@ msgctxt "block description"
 msgid "Build a customizable frontend form and collect customer testimonials easily."
 msgstr ""
 
-#: dist/rtp-blocks.js
+#: dist/rtp-blocks.js dist/rtp-dashboard.js
 msgctxt "block title"
 msgid "List"
 msgstr ""

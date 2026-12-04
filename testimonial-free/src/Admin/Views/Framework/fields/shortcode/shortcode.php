@@ -44,9 +44,19 @@ if ( ! class_exists( 'SPFTESTIMONIAL_Field_shortcode' ) ) {
 
 			$post_id = get_the_ID();
 			if ( ! empty( $this->field['shortcode'] ) && 'manage_view' === $this->field['shortcode'] ) {
-				echo ( ! empty( $post_id ) ) ? '<div class="spftestimonial-scode-wrap-side"><p>To display your testimonial view, add the following shortcode to your post, custom post types, page, widget, or block editor. If you are adding the testimonial view to your theme files, additionally include the surrounding PHP code, <a href="https://docs.realtestimonials.io/guide/classic/manage-views#place-the-view-on-a-page" target="_blank">see how</a>.‎</p><span class="spftestimonial-shortcode-selectable">[sp_testimonial id="' . esc_attr( $post_id ) . '"]</span></div><div class="sp-testimonial-after-copy-text"><i class="fa fa-check-circle"></i> Shortcode Copied to Clipboard! </div>' : '';
+				echo ( ! empty( $post_id ) ) ? '<div class="spftestimonial-scode-wrap-side"><p>' . sprintf(
+					/* translators: 1: opening link tag, 2: closing link tag. */
+					esc_html__( 'To display your testimonial view, add the following shortcode to your post, custom post types, page, widget, or block editor. If you are adding the testimonial view to your theme files, additionally include the surrounding PHP code, %1$ssee how%2$s.', 'testimonial-free' ),
+					'<a href="https://docs.realtestimonials.io/guide/classic/manage-views#place-the-view-on-a-page" target="_blank">',
+					'</a>'
+				) . '‎</p><span class="spftestimonial-shortcode-selectable">[sp_testimonial id="' . esc_attr( $post_id ) . '"]</span></div><div class="sp-testimonial-after-copy-text"><i class="fa fa-check-circle"></i> ' . esc_html__( 'Shortcode Copied to Clipboard!', 'testimonial-free' ) . ' </div>' : '';
 			} elseif ( ! empty( $this->field['shortcode'] ) && 'form' === $this->field['shortcode'] ) {
-				echo ( ! empty( $post_id ) ) ? '<div class="spftestimonial-scode-wrap-side"><p>To display the Testimonial Form, copy and paste this shortcode into your post, page, custom post, block editor, or page builder. <a href="https://docs.realtestimonials.io/guide/classic/testimonial-forms#place-the-form-on-a-page" target="_blank">Learn how</a> to include it in your template file.</p><span class="spftestimonial-shortcode-selectable">[sp_testimonial_form id="' . esc_attr( $post_id ) . '"]</span></div><div class="sp-testimonial-after-copy-text"><i class="fa fa-check-circle"></i> Shortcode Copied to Clipboard!</div>' : '';
+				echo ( ! empty( $post_id ) ) ? '<div class="spftestimonial-scode-wrap-side"><p>' . sprintf(
+					/* translators: 1: opening link tag, 2: closing link tag. */
+					esc_html__( 'To display the Testimonial Form, copy and paste this shortcode into your post, page, custom post, block editor, or page builder. %1$sLearn how%2$s to include it in your template file.', 'testimonial-free' ),
+					'<a href="https://docs.realtestimonials.io/guide/classic/testimonial-forms#place-the-form-on-a-page" target="_blank">',
+					'</a>'
+				) . '</p><span class="spftestimonial-shortcode-selectable">[sp_testimonial_form id="' . esc_attr( $post_id ) . '"]</span></div><div class="sp-testimonial-after-copy-text"><i class="fa fa-check-circle"></i> ' . esc_html__( 'Shortcode Copied to Clipboard!', 'testimonial-free' ) . '</div>' : '';
 			} elseif ( ! empty( $this->field['shortcode'] ) && 'pro_notice' === $this->field['shortcode'] ) {
 				if ( ! empty( $post_id ) ) {
 					echo '<div class="sp_tpro_shortcode-area sp_tpro-notice-wrapper">';
@@ -83,7 +93,12 @@ if ( ! class_exists( 'SPFTESTIMONIAL_Field_shortcode' ) ) {
 					echo '</div>';
 				}
 			} else {
-				echo ( ! empty( $post_id ) ) ? '<div class="spftestimonial-scode-wrap-side"><p>Real Testimonials has seamless integration with Gutenberg, Classic Editor, <strong>Elementor, Divi,</strong> Bricks, Beaver, Oxygen, WPBakery Builder, etc.</p></div>' : '';
+				echo ( ! empty( $post_id ) ) ? '<div class="spftestimonial-scode-wrap-side"><p>' . sprintf(
+					/* translators: 1: opening strong tag, 2: closing strong tag. */
+					esc_html__( 'Real Testimonials has seamless integration with Gutenberg, Classic Editor, %1$sElementor, Divi,%2$s Bricks, Beaver, Oxygen, WPBakery Builder, etc.', 'testimonial-free' ),
+					'<strong>',
+					'</strong>'
+				) . '</p></div>' : '';
 			}
 		}
 	}

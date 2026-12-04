@@ -338,30 +338,30 @@ class Admin {
 		$labels        = apply_filters(
 			'sp_testimonial_post_type_labels',
 			array(
-				/* translators: %s is replaced with 'member plural name' */
+				/* translators: %s is replaced with the testimonial plural name */
 				'name'                  => wp_sprintf( __( 'All %s', 'testimonial-free' ), esc_html( $plural_name ) ),
 				'singular_name'         => $singular_name,
 				'menu_name'             => __( 'Real Testimonials', 'testimonial-free' ),
-				/* translators: %s is replaced with 'member plural name' */
+				/* translators: %s is replaced with the testimonial plural name */
 				'all_items'             => wp_sprintf( __( 'All %s', 'testimonial-free' ), esc_html( $plural_name ) ),
 				'add_new'               => __( 'Add New', 'testimonial-free' ),
 				'add_new_item'          => __( 'Add New', 'testimonial-free' ),
 				'edit'                  => __( 'Edit', 'testimonial-free' ),
-				/* translators: %s is replaced with 'member plural name' */
+				/* translators: %s is replaced with the testimonial singular name */
 				'edit_item'             => wp_sprintf( __( 'Edit %s', 'testimonial-free' ), esc_html( $singular_name ) ),
-				/* translators: %s is replaced with 'member plural name' */
+				/* translators: %s is replaced with the testimonial singular name */
 				'new_item'              => wp_sprintf( __( 'New %s', 'testimonial-free' ), esc_html( $singular_name ) ),
-				/* translators: %s is replaced with 'member plural name' */
+				/* translators: %s is replaced with the testimonial plural name */
 				'search_items'          => wp_sprintf( __( 'Search %s', 'testimonial-free' ), esc_html( $plural_name ) ),
-				/* translators: %s is replaced with 'member plural name' */
+				/* translators: %s is replaced with the testimonial plural name */
 				'not_found'             => wp_sprintf( __( 'No %s found', 'testimonial-free' ), esc_html( $plural_name ) ),
-				/* translators: %s is replaced with 'member plural name' */
+				/* translators: %s is replaced with the testimonial plural name */
 				'not_found_in_trash'    => wp_sprintf( __( 'No %s found in Trash', 'testimonial-free' ), esc_html( $plural_name ) ),
-				/* translators: %s is replaced with 'member plural name' */
+				/* translators: %s is replaced with the testimonial plural name */
 				'parent'                => wp_sprintf( __( 'Parent %s', 'testimonial-free' ), esc_html( $plural_name ) ),
-				/* translators: %s is replaced with 'member plural name' */
+				/* translators: %s is replaced with the testimonial singular name */
 				'featured_image'        => wp_sprintf( __( '%s Image', 'testimonial-free' ), esc_html( $singular_name ) ),
-				/* translators: %s is replaced with 'member plural name' */
+				/* translators: %s is replaced with the testimonial singular name */
 				'set_featured_image'    => wp_sprintf( __( 'Set %s image', 'testimonial-free' ), esc_html( $singular_name ) ),
 				'remove_featured_image' => __( 'Remove image', 'testimonial-free' ),
 				'use_featured_image'    => __( 'Use as image', 'testimonial-free' ),
@@ -372,7 +372,7 @@ class Admin {
 			'sp_testimonial_post_type_args',
 			array(
 				'label'              => $singular_name,
-				/* translators: %s is replaced with 'member plural name' */
+				/* translators: %s is replaced with the testimonial singular name */
 				'description'        => wp_sprintf( __( '%s custom post type.', 'testimonial-free' ), esc_html( $singular_name ) ),
 				'taxonomies'         => array(),
 				'public'             => false,

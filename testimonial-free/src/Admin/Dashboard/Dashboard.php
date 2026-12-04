@@ -247,6 +247,7 @@ class Dashboard {
 			(string) filemtime( SP_RT_PLUGIN_PATH . 'dist/rtp-dashboard.js' ),
 			true
 		);
+		wp_set_script_translations( 'sp_real_dashboard_script', 'testimonial-free', SP_RT_PLUGIN_PATH . 'languages' );
 		/**
 		 * Enqueue block admin dashboard main style.
 		 */
@@ -679,7 +680,10 @@ class Dashboard {
 						if ( isset( $plugin['active_installs'] ) ) {
 							?>
 							<div class="column-downloaded">
-								<?php echo esc_html( number_format_i18n( $plugin['active_installs'] ) ) . esc_html__( '+ Active Installations', 'testimonial-free' ); ?>
+								<?php
+								/* translators: %s: number of active installations. */
+								echo esc_html( sprintf( __( '%s+ Active Installations', 'testimonial-free' ), number_format_i18n( $plugin['active_installs'] ) ) );
+								?>
 							</div>
 							<?php
 						}

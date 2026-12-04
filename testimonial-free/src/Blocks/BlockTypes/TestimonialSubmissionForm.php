@@ -215,6 +215,13 @@ class TestimonialSubmissionForm extends BlockBase {
 		$_field_width = $field['fieldWidth'] ?? array();
 		$field_width  = self::field_width_css( $_field_width, $fields_gap, $field_border );
 
+		/* translators: 1: words typed, 2: word limit. */
+		$length_format = __( '%1$s words out of %2$s', 'testimonial-free' );
+		if ( 'characters' === $limit_unit ) {
+			/* translators: 1: characters typed, 2: character limit. */
+			$length_format = __( '%1$s characters out of %2$s', 'testimonial-free' );
+		}
+
 		$length_attrs = '';
 		if ( 'limited' === $length_mode && $limit_value > 0 ) {
 			$length_attrs = ' data-length-unit="' . esc_attr( $limit_unit ) . '" data-length-limit="' . esc_attr( (string) $limit_value ) . '"';
@@ -237,7 +244,7 @@ class TestimonialSubmissionForm extends BlockBase {
 				</label>
 				<?php if ( 'limited' === $length_mode && $limit_value > 0 ) { ?>
 					<span class="sp-real-tsf-field__length">
-						0 <?php echo esc_html( $limit_unit ); ?> out of <?php echo esc_html( (string) $limit_value ); ?>
+						<?php echo esc_html( sprintf( $length_format, '0', (string) $limit_value ) ); ?>
 					</span>
 					<?php } ?>
 			</div>

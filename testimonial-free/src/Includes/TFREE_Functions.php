@@ -111,19 +111,20 @@ class TFREE_Functions {
 
 			$text = sprintf(
 				'<div class="sp-real-footer-container">
-					<div class="sp-real-footer-left">
-						<span class="sp-real-footer-made-with">%s</span>
-						%s
-						<span class="sp-real-footer-by">%s</span>
-						<a href="https://shapedplugin.com/about-us/" target="_blank" rel="noopener noreferrer" class="sp-real-footer-team-link">ShapedPlugin LLC Team</a>
-					</div>
-					<div class="sp-real-footer-social">%s %s</div>
+					<div class="sp-real-footer-left"><span class="sp-real-footer-made-with">%s</span></div>
+					<div class="sp-real-footer-social">%s</div>
 				</div>',
-				esc_html__( 'Made with', 'testimonial-free' ),
-				$heart_icon,
-				esc_html__( 'by the', 'testimonial-free' ),
-				esc_html__( 'Get Connected with', 'testimonial-free' ),
-				$social_html
+				sprintf(
+					/* translators: 1: heart icon, 2: link to the ShapedPlugin team page. */
+					esc_html__( 'Made with %1$s by the %2$s', 'testimonial-free' ),
+					$heart_icon,
+					'<a href="https://shapedplugin.com/about-us/" target="_blank" rel="noopener noreferrer" class="sp-real-footer-team-link">ShapedPlugin LLC Team</a>'
+				),
+				sprintf(
+					/* translators: %s: social profile links. */
+					esc_html__( 'Get Connected with %s', 'testimonial-free' ),
+					$social_html
+				)
 			);
 		}
 

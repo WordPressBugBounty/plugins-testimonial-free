@@ -79,7 +79,7 @@ function get_testimonial_html( $request ) {
 		return new \WP_REST_Response(
 			array(
 				'success' => false,
-				'html'    => '<div style="padding:20px;text-align:center;color:#999;">Invalid template ID</div>',
+				'html'    => '<div style="padding:20px;text-align:center;color:#999;">' . esc_html__( 'Invalid template ID', 'testimonial-free' ) . '</div>',
 			),
 			400
 		);
@@ -91,7 +91,7 @@ function get_testimonial_html( $request ) {
 		return new \WP_REST_Response(
 			array(
 				'success' => false,
-				'html'    => '<div style="padding:20px;text-align:center;color:#999;">Template not found or not published</div>',
+				'html'    => '<div style="padding:20px;text-align:center;color:#999;">' . esc_html__( 'Template not found or not published', 'testimonial-free' ) . '</div>',
 			),
 			404
 		);

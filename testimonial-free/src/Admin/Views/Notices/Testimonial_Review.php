@@ -71,15 +71,24 @@ class Testimonial_Review {
 				<img src="<?php echo esc_url( SP_TFREE_URL . 'Admin/assets/images/testimonial-review-icon.png' ); ?>" alt="Testimonial">
 			</div>
 			<div class="sp-testimonial-notice-text">
-				<h3>Enjoying <strong>Real Testimonials</strong>?</h3>
-				<p>We hope you had a wonderful experience using <strong>Real Testimonials</strong>. Please take a moment to leave a review on <a href="https://wordpress.org/support/plugin/testimonial-free/reviews/" target="_blank"><strong>WordPress.org</strong></a>?
-				Your positive review will help us improve. Thank you! 😊</p>
+				<h3><?php
+				/* translators: %s: plugin name in bold. */
+				printf( esc_html__( 'Enjoying %s?', 'testimonial-free' ), '<strong>Real Testimonials</strong>' );
+				?></h3>
+				<p><?php
+				printf(
+					/* translators: 1: plugin name in bold, 2: WordPress.org review link. */
+					esc_html__( 'We hope you had a wonderful experience using %1$s. Please take a moment to leave a review on %2$s? Your positive review will help us improve. Thank you! 😊', 'testimonial-free' ),
+					'<strong>Real Testimonials</strong>',
+					'<a href="https://wordpress.org/support/plugin/testimonial-free/reviews/" target="_blank"><strong>WordPress.org</strong></a>'
+				);
+				?></p>
 
 				<p class="sp-testimonial-review-actions">
-					<a href="https://wordpress.org/support/plugin/testimonial-free/reviews/" target="_blank" class="button button-primary notice-dismissed rate-testimonial">Ok, you deserve ★★★★★</a>
-					<a href="#" class="notice-dismissed remind-me-later"><span class="dashicons dashicons-clock"></span>Nope, maybe later
+					<a href="https://wordpress.org/support/plugin/testimonial-free/reviews/" target="_blank" class="button button-primary notice-dismissed rate-testimonial"><?php esc_html_e( 'Ok, you deserve ★★★★★', 'testimonial-free' ); ?></a>
+					<a href="#" class="notice-dismissed remind-me-later"><span class="dashicons dashicons-clock"></span><?php esc_html_e( 'Nope, maybe later', 'testimonial-free' ); ?>
 					</a>
-					<a href="#" class="notice-dismissed never-show-again"><span class="dashicons dashicons-dismiss"></span>Never show again</a>
+					<a href="#" class="notice-dismissed never-show-again"><span class="dashicons dashicons-dismiss"></span><?php esc_html_e( 'Never show again', 'testimonial-free' ); ?></a>
 				</p>
 			</div>
 		</div>

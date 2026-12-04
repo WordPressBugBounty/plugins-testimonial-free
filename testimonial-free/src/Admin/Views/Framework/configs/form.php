@@ -379,7 +379,7 @@ SPFTESTIMONIAL::createSection(
 										'id'      => 'after',
 										'type'    => 'text',
 										'title'   => __( 'After', 'testimonial-free' ),
-										'default' => __( 'A headline  or tagline for your testimonial.', 'testimonial-free' ),
+										'default' => __( 'A headline or tagline for your testimonial.', 'testimonial-free' ),
 									),
 									array(
 										'id'      => 'required',

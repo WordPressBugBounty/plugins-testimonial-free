@@ -343,17 +343,29 @@ class Helper {
 	 * @since 3.0.0
 	 */
 	public static function render_text_length_counter( $specific_id, $char_limit, $word_limit, $length_type ) {
+		if ( 'characters' === $length_type ) {
+			$limit = $char_limit;
+			/* translators: Testimonial form length counter. 1: number of characters typed, 2: the character limit. */
+			$template = __( '%1$s characters out of %2$s', 'testimonial-free' );
+		} else {
+			$limit = $word_limit;
+			/* translators: Testimonial form length counter. 1: number of words typed, 2: the word limit. */
+			$template = __( '%1$s words out of %2$s', 'testimonial-free' );
+		}
+
+		// form-config.js rewrites the counter while typing, from the same translated template.
 		$data_attributes = wp_json_encode(
 			array(
 				'characters' => esc_attr( $char_limit ),
 				'words'      => esc_attr( $word_limit ),
 				'type'       => esc_attr( $length_type ),
+				'template'   => $template,
 			)
 		);
 
-		$display_text = ( 'characters' === $length_type ) ? '0 characters out of ' . esc_html( $char_limit ) : '0 words out of ' . esc_html( $word_limit );
+		$display_text = sprintf( $template, 0, $limit );
 
-		if ( ( 'characters' === $length_type && $char_limit > 0 ) || ( 'characters' !== $length_type && $word_limit > 0 ) ) {
+		if ( $limit > 0 ) {
 			echo '<span class="sp-maximum_length" data-length_type=\'' . esc_attr( $data_attributes ) . '\' id="' . esc_attr( $specific_id ) . '">' . esc_html( $display_text ) . '</span>';
 		}
 	}

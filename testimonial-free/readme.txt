@@ -4,7 +4,7 @@ Tags: testimonials, testimonial slider, review form, video testimonials, social 
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.1.3
+Stable tag: 4.1.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,6 +27,8 @@ Collect reviews with a testimonial form and star ratings, then show a testimonia
 [youtube https://www.youtube.com/watch?v=-eSIbpv8Hik&list=PLoUb-7uG-5jM2sjscSqBVj07VXOqt0qHZ]
 
 = Testimonial Showcase Live in Minutes =
+
+Build everything visually in the block editor and go live in three quick steps. Easy to use, no coding required.
 
 1. **Collect** – Get testimonials in three ways: add the **[Testimonial Submission Form](https://realtestimonials.io/patterns/#testimonial-submission-form)** block to any page, add them yourself from the dashboard, or import them from a CSV file.
 2. **Approve** – New submissions arrive as Pending, Private, or Draft. Review them under Real Testimonials → All Testimonials and publish the ones you want to show.
@@ -384,6 +386,19 @@ Open a ticket at **[ShapedPlugin Support](https://shapedplugin.com/create-suppor
 32. Form labels and messages.
 
 == Changelog ==
+
+= 4.1.4 – Dec 4, 2026 =
+* New: German, Spanish, French, Italian, Japanese, and Dutch translations, so the plugin shows in your site's language.
+* Improved: More plugin text can now be translated, including block titles, form field labels, and the form's character and word counter.
+* Improved: The testimonial form now uses your theme's fonts, with matching input sizes.
+* Improved: The Plugins page now links to Live Demo, Documentation, and Support.
+* Improved: The Get Help link in the settings now opens the WordPress.org support forum.
+* Fixed: English help text on the testimonial form showing its punctuation at the start on RTL sites.
+* Fixed: The search hint in the settings missing the number of characters left to type.
+* Fixed: Unpublished and password-protected views and forms showing to visitors.
+* Fixed: Security hardening for the carousel settings read from the page.
+* Updated: The bundled axios library to 1.22.0.
+* Updated: The language (.pot) file.
 
 = 4.1.3 – Dec 1, 2026 =
 * Fixed: The Saved Template shortcode panel widening the block editor sidebar.
@@ -867,5 +882,5 @@ Open a ticket at **[ShapedPlugin Support](https://shapedplugin.com/create-suppor
 
 == Upgrade Notice ==
 
-= 4.1.3 =
-WordPress 7.2 compatibility with block editor settings panel fixes.
+= 4.1.4 =
+Security fixes, six new translations and testimonial form improvements. Update recommended.

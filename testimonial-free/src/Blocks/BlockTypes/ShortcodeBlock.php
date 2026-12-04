@@ -130,6 +130,10 @@ class ShortcodeBlock {
 		register_block_type(
 			$this->block_name,
 			array(
+				// Title and description from block.json, translated server-side: the editor
+				// script keeps the server values so they show in the site language.
+				'title'           => _x( 'Classic View Shortcode', 'block title', 'testimonial-free' ),
+				'description'     => _x( 'Insert a saved testimonial view (shortcode) into your page.', 'block description', 'testimonial-free' ),
 				'attributes'      => array(
 					'shortcode'          => array(
 						'type'    => 'string',

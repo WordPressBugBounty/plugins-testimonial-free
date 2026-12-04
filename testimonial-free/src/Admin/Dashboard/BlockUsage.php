@@ -717,7 +717,6 @@ if ( ! class_exists( 'ShapedPlugin\TestimonialFree\Admin\Dashboard\BlockUsage' )
 					'numberposts'            => self::MAX_POSTS,
 					'orderby'                => 'modified',
 					'order'                  => 'DESC',
-					'suppress_filters'       => true,
 					'update_post_term_cache' => false,
 				)
 			);

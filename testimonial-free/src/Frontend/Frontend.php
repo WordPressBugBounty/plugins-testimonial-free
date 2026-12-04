@@ -80,6 +80,11 @@ class Frontend {
 		if ( empty( $post_id ) || 'spt_shortcodes' !== get_post_type( $post_id ) || 'trash' === get_post_status( $post_id ) ) {
 			return;
 		}
+		// Unpublished or password-protected views render only for users who can edit them.
+		$is_public = 'publish' === get_post_status( $post_id ) && ! post_password_required( $post_id );
+		if ( ! $is_public && ! current_user_can( 'edit_post', $post_id ) ) {
+			return;
+		}
 		$setting_options    = get_option( 'sp_testimonial_pro_options' );
 		$shortcode_data     = get_post_meta( $post_id, 'sp_tpro_shortcode_options', true );
 		$layout_data        = get_post_meta( $post_id, 'sp_tpro_layout_options', true );
@@ -320,6 +325,11 @@ class Frontend {
 		}
 		$form_id = isset( $attributes['id'] ) ? esc_attr( (int) $attributes['id'] ) : 0;
 		if ( empty( $form_id ) || 'spt_testimonial_form' !== get_post_type( $form_id ) || 'trash' === get_post_status( $form_id ) ) {
+			return;
+		}
+		// Unpublished or password-protected forms render (and accept submissions) only for users who can edit them.
+		$is_public = 'publish' === get_post_status( $form_id ) && ! post_password_required( $form_id );
+		if ( ! $is_public && ! current_user_can( 'edit_post', $form_id ) ) {
 			return;
 		}
 		$setting_options = get_option( 'sp_testimonial_pro_options' );

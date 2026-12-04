@@ -7,8 +7,12 @@ jQuery(document).ready(function ($) {
         var formID = '#' + $(this).attr('id');
         var titleID = $(formID).find('.sp-tpro-form-title').attr('id');
 
+        // The counter text, from the translated template the form prints, e.g. "%1$s characters out of %2$s".
+        function counterText(template, count, limit) {
+            return String(template).replace('%1$s', count).replace('%2$s', limit);
+        }
         // Function to limit the input to a maximum characters.
-        function maximumCharacterLimit(selector, displayCounter, limit) {
+        function maximumCharacterLimit(selector, displayCounter, limit, template) {
             $(selector).on('keydown', function () {
                 var input = $(this).val();
                 // Truncate if exceeds limit
@@ -16,11 +20,11 @@ jQuery(document).ready(function ($) {
                     input = input.slice(0, limit);
                     $(this).val(input);
                 }
-                $(displayCounter).text(input.length + " characters out of " + limit);
+                $(displayCounter).text(counterText(template || '%1$s characters out of %2$s', input.length, limit));
             });
         }
         // Function to limit the input to a maximum words.
-        function maximumWordLimit(selector, displayCounter, limit) {
+        function maximumWordLimit(selector, displayCounter, limit, template) {
             $(selector).on('keydown', function (e) {
                 var input = $(this).val();
                 var words = input.trim().split(/\s+/);
@@ -28,7 +32,7 @@ jQuery(document).ready(function ($) {
                     var truncated = words.slice(0, limit).join(" ");
                     $(this).val(truncated);
                 }
-                $(displayCounter).text(words.length + " words out of " + limit);
+                $(displayCounter).text(counterText(template || '%1$s words out of %2$s', words.length, limit));
             });
         }
 
@@ -43,9 +47,9 @@ jQuery(document).ready(function ($) {
 
             // Display the character or word counter dynamic text of testimonial Title.
             if (titleLimitType === 'characters') {
-                maximumCharacterLimit('#tpro_testimonial_title' + titleID, '#sp-maximum_length', titleCharLimit);
+                maximumCharacterLimit('#tpro_testimonial_title' + titleID, '#sp-maximum_length', titleCharLimit, spTestimonialLimit.template);
             } else {
-                maximumWordLimit('#tpro_testimonial_title' + titleID, '#sp-maximum_length', titleWordLimit);
+                maximumWordLimit('#tpro_testimonial_title' + titleID, '#sp-maximum_length', titleWordLimit, spTestimonialLimit.template);
             }
         }
 
@@ -60,9 +64,9 @@ jQuery(document).ready(function ($) {
 
             // Display the character or word counter dynamic text of testimonial Content.
             if (contentLimitType === 'characters') {
-                maximumCharacterLimit('#tpro_client_testimonial' + titleID, '#sp-content_maximum_length', contentCharLimit);
+                maximumCharacterLimit('#tpro_client_testimonial' + titleID, '#sp-content_maximum_length', contentCharLimit, spTestimonialContentLimit.template);
             } else {
-                maximumWordLimit('#tpro_client_testimonial' + titleID, '#sp-content_maximum_length', contentWordLimit);
+                maximumWordLimit('#tpro_client_testimonial' + titleID, '#sp-content_maximum_length', contentWordLimit, spTestimonialContentLimit.template);
             }
         }
 

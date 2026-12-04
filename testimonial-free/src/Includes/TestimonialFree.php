@@ -203,8 +203,9 @@ class TestimonialFree {
 	 */
 	public function after_testimonial_free_row_meta( $plugin_meta, $file ) {
 		if ( SP_TFREE_BASENAME === $file ) {
-			$plugin_meta[] = '<a href="https://docs.realtestimonials.io/guide/introduction" target="_blank">' . __( 'Docs', 'testimonial-free' ) . '</a>';
-			$plugin_meta[] = '<a href="https://demos.realtestimonials.io/real-testimonials-lite-version-demo/" target="_blank">' . __( 'Live Demo', 'testimonial-free' ) . '</a>';
+			$plugin_meta[] = '<a href="https://demos.realtestimonials.io/real-testimonials-lite-version-demo/" target="_blank">' . esc_html__( 'Live Demo', 'testimonial-free' ) . '</a>';
+			$plugin_meta[] = '<a href="https://docs.realtestimonials.io/guide/introduction" target="_blank">' . esc_html__( 'Documentation', 'testimonial-free' ) . '</a>';
+			$plugin_meta[] = '<a href="https://wordpress.org/support/plugin/testimonial-free/" target="_blank">' . esc_html__( 'Support', 'testimonial-free' ) . '</a>';
 		}
 
 		return $plugin_meta;
@@ -278,7 +279,7 @@ class TestimonialFree {
 
 			case 'shortcode':
 				echo '<input class="sp_tfree_input" style="width: 230px;padding: 4px 8px;" type="text" readonly="readonly" value="[sp_testimonial id=&quot;' . esc_attr( $post_id ) . '&quot;]"/>
-                <div class="sp-testimonial-after-copy-text"><i class="fa fa-check-circle"></i> Shortcode Copied to Clipboard! </div>';
+                <div class="sp-testimonial-after-copy-text"><i class="fa fa-check-circle"></i> ' . esc_html__( 'Shortcode Copied to Clipboard!', 'testimonial-free' ) . ' </div>';
 				break;
 			case 'testimonial_layout':
 				echo esc_html( ucwords( str_replace( '-', ' ', $layout ) ) );

@@ -295,7 +295,7 @@ if ( ! class_exists( 'SPFTESTIMONIAL_Metabox' ) ) {
 				?>
 			<div id="sp_tpro_live_preview" class="postbox " style="display: none;">
 				<div class="postbox-header">
-					<h2>Live Preview</h2>
+					<h2><?php esc_html_e( 'Live Preview', 'testimonial-free' ); ?></h2>
 				</div>
 				<div class="inside">
 					<div class="spftestimonial spftestimonial-metabox spftestimonial-theme-dark">
@@ -311,7 +311,7 @@ if ( ! class_exists( 'SPFTESTIMONIAL_Metabox' ) ) {
 										</div>
 									</div>
 								</div><a class="btn btn-success" id="sp-testimonial-show-preview" data-id="<?php esc_attr( $post->ID ); ?>" href=""> <i
-								class="fa fa-eye" aria-hidden="true"></i>Show Preview</a>
+								class="fa fa-eye" aria-hidden="true"></i><?php esc_html_e( 'Show Preview', 'testimonial-free' ); ?></a>
 							</div>
 							<div class="clear"></div>
 						</div>
@@ -400,7 +400,7 @@ if ( ! class_exists( 'SPFTESTIMONIAL_Metabox' ) ) {
 			}
 
 			echo '</div>';
-			echo '<a class="btn btn-success" id="sp-testimonial-show-preview" data-id="' . esc_attr( $post->ID ) . '"href=""> <i class="fa fa-eye" aria-hidden="true"></i> Show Preview</a>';
+			echo '<a class="btn btn-success" id="sp-testimonial-show-preview" data-id="' . esc_attr( $post->ID ) . '"href=""> <i class="fa fa-eye" aria-hidden="true"></i> ' . esc_html__( 'Show Preview', 'testimonial-free' ) . '</a>';
 
 			if ( ! empty( $this->args['show_restore'] ) || ! empty( $this->args['show_reset'] ) ) {
 

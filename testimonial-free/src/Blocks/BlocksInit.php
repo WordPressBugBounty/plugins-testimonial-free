@@ -155,6 +155,7 @@ class BlocksInit {
 			(string) filemtime( SP_RT_PLUGIN_PATH . 'dist/rtp-blocks.js' ),
 			true
 		);
+		wp_set_script_translations( 'sp-real-blocks-editor', 'testimonial-free', SP_RT_PLUGIN_PATH . 'languages' );
 
 		// Register style for frontend and editor.
 		wp_register_style(

@@ -45,7 +45,7 @@ class Shortcode_Widget_Deprecated extends \Elementor\Widget_Base {
 	 * @return string Widget title.
 	 */
 	public function get_title() {
-		return __( 'Real Testimonial Deprecated', 'testimonial-free' );
+		return __( 'Real Testimonials (Deprecated)', 'testimonial-free' );
 	}
 
 	/**
@@ -149,7 +149,7 @@ class Shortcode_Widget_Deprecated extends \Elementor\Widget_Base {
 		$sp_testimonial_shortcode = $settings['sp_testimonial_free_shortcode'];
 
 		if ( '' === $sp_testimonial_shortcode ) {
-			echo '<div style="text-align: center; margin-top: 0; padding: 10px" class="elementor-add-section-drag-title">Select a shortcode</div>';
+			echo '<div style="text-align: center; margin-top: 0; padding: 10px" class="elementor-add-section-drag-title">' . esc_html__( 'Select a shortcode', 'testimonial-free' ) . '</div>';
 			return;
 		}
 
