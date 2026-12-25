@@ -75,6 +75,8 @@ class TestimonialQuery {
 			'post_type'      => $args['post_type'],
 			'posts_per_page' => $args['per_page'],
 			'post_status'    => $args['post_status'],
+			// Password-protected testimonials stay out of every block and the public query AJAX.
+			'has_password'   => false,
 			'paged'          => $args['page'],
 			'orderby'        => $args['orderby'],
 			'order'          => $args['order'],
@@ -239,7 +241,7 @@ class TestimonialQuery {
 			// Standard WordPress post fields.
 			'id'              => $post_id,
 			'title'           => get_the_title( $post ),
-			'content'         => Sanitizer::kses_content( apply_filters( 'the_content', $post->post_content ) ),
+			'content'         => post_password_required( $post ) ? '' : Sanitizer::kses_content( apply_filters( 'the_content', $post->post_content ) ),
 			'excerpt'         => get_the_excerpt( $post ),
 			'slug'            => $post->post_name,
 			'status'          => $post->post_status,

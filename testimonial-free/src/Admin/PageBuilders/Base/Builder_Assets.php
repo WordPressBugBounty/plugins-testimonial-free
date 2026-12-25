@@ -216,7 +216,7 @@ class Builder_Assets {
 			wp_add_inline_script( 'sp-real-blocks-frontend', $custom_js );
 		}
 
-		$custom_css = isset( $settings['custom_css'] ) ? trim( $settings['custom_css'] ) : '';
+		$custom_css = isset( $settings['custom_css'] ) ? trim( wp_strip_all_tags( $settings['custom_css'] ) ) : ''; // CSS only: no tag may close the style element.
 		if ( ! empty( $custom_css ) ) {
 			wp_add_inline_style( 'sp-real-blocks-style', $custom_css );
 		}

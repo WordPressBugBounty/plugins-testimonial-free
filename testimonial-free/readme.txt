@@ -4,7 +4,7 @@ Tags: testimonials, testimonial slider, review form, video testimonials, social 
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.1.4
+Stable tag: 4.1.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -386,6 +386,13 @@ Open a ticket at **[ShapedPlugin Support](https://shapedplugin.com/create-suppor
 32. Form labels and messages.
 
 == Changelog ==
+
+= 4.1.5 – Dec 25, 2026 =
+* New: Brazilian Portuguese and Polish translations, so the plugin shows in your site's language.
+* Fixed: Password-protected testimonials now stay out of blocks and views, so private reviews are never shown to visitors.
+* Fixed: View previews and the Elementor editor now list only published testimonials, so submissions waiting for approval stay private.
+* Fixed: Security hardening for custom CSS and JS, testimonial names, view settings, and imported files.
+* Updated: The language (.pot) file.
 
 = 4.1.4 – Dec 4, 2026 =
 * New: German, Spanish, French, Italian, Japanese, and Dutch translations, so the plugin shows in your site's language.
@@ -881,6 +888,9 @@ Open a ticket at **[ShapedPlugin Support](https://shapedplugin.com/create-suppor
 * First Release
 
 == Upgrade Notice ==
+
+= 4.1.5 =
+Security fixes for protected and unapproved testimonials, plugin settings, and imports. Update recommended.
 
 = 4.1.4 =
 Security fixes, six new translations and testimonial form improvements. Update recommended.

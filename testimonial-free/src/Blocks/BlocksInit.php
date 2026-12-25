@@ -234,7 +234,7 @@ class BlocksInit {
 				wp_add_inline_script( 'sp-real-blocks-editor', $sp_real_custom_js );
 			}
 		}
-		$sp_real_custom_css = isset( $sp_real_plugin_settings['custom_css'] ) ? trim( $sp_real_plugin_settings['custom_css'] ) : '';
+		$sp_real_custom_css = isset( $sp_real_plugin_settings['custom_css'] ) ? trim( wp_strip_all_tags( $sp_real_plugin_settings['custom_css'] ) ) : ''; // CSS only: no tag may close the style element.
 		if ( ! empty( $sp_real_custom_css ) ) {
 			wp_add_inline_style( 'sp-real-blocks-style', $sp_real_custom_css );
 		}

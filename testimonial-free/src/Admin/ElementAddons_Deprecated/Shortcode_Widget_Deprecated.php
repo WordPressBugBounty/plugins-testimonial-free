@@ -148,15 +148,23 @@ class Shortcode_Widget_Deprecated extends \Elementor\Widget_Base {
 		$settings                 = $this->get_settings_for_display();
 		$sp_testimonial_shortcode = $settings['sp_testimonial_free_shortcode'];
 
-		if ( '' === $sp_testimonial_shortcode ) {
+		// The setting is a view id: anything else is refused before it reaches the markup or the inline script.
+		$generator_id = absint( $sp_testimonial_shortcode );
+		if ( ! $generator_id ) {
 			echo '<div style="text-align: center; margin-top: 0; padding: 10px" class="elementor-add-section-drag-title">' . esc_html__( 'Select a shortcode', 'testimonial-free' ) . '</div>';
 			return;
 		}
 
-		$generator_id = $sp_testimonial_shortcode;
-
 		if ( \Elementor\Plugin::$instance->editor->is_edit_mode() ) {
-			$post_id         = $generator_id;
+			$post_id = $generator_id;
+			// Same rule as the [sp_testimonial] shortcode (Frontend::shortcode_render()): a view that is not
+			// trashed, and an unpublished or password-protected one only for users who can edit it.
+			if ( 'spt_shortcodes' !== get_post_type( $post_id ) || 'trash' === get_post_status( $post_id ) ) {
+				return;
+			}
+			if ( ( 'publish' !== get_post_status( $post_id ) || post_password_required( $post_id ) ) && ! current_user_can( 'edit_post', $post_id ) ) {
+				return;
+			}
 			$setting_options = get_option( 'sp_testimonial_pro_options' );
 			$shortcode_data  = get_post_meta( $post_id, 'sp_tpro_shortcode_options', true );
 			$layout_data     = get_post_meta( $post_id, 'sp_tpro_layout_options', true );
@@ -168,11 +176,11 @@ class Shortcode_Widget_Deprecated extends \Elementor\Widget_Base {
 			Helper::sp_testimonial_html_show( $post_id, $setting_options, $shortcode_data, $layout_data, $main_section_title );
 			?>
 			<script>
-			jQuery('#sp-testimonial-preloader-' + <?php echo esc_attr( $generator_id ); ?>).animate({ opacity: 0, zIndex: -99 }, 600);
+			jQuery('#sp-testimonial-preloader-' + <?php echo absint( $generator_id ); ?>).animate({ opacity: 0, zIndex: -99 }, 600);
 			</script>
 			<?php
 		} else {
-			echo do_shortcode( '[sp_testimonial id="' . esc_attr( $generator_id ) . '"]' );
+			echo do_shortcode( '[sp_testimonial id="' . absint( $generator_id ) . '"]' );
 		}
 	}
 }

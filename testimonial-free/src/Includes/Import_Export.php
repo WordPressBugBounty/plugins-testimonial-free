@@ -170,6 +170,30 @@ class Import_Export {
 	}
 
 	/**
+	 * Filter the HTML of an imported meta value after it is unserialized.
+	 *
+	 * Serialized data can hold escaped characters, so the filter that runs on the uploaded
+	 * file does not see every tag. Only strings are filtered; other types keep their type.
+	 *
+	 * @since 4.1.5
+	 *
+	 * @param mixed $value Unserialized meta value.
+	 * @return mixed
+	 */
+	protected function filter_import_value( $value ) {
+		if ( apply_filters( 'sp_testimonial_allow_import_tags', false ) ) {
+			return $value;
+		}
+
+		return map_deep(
+			$value,
+			function ( $item ) {
+				return is_string( $item ) ? wp_kses_post( $item ) : $item;
+			}
+		);
+	}
+
+	/**
 	 * Filter description field to export.
 	 * Convert newlines to '\n'.
 	 *
@@ -339,7 +363,7 @@ class Import_Export {
 							continue;
 						}
 						if ( is_string( $value ) ) {
-							$value = $this->maybe_unserialize( str_replace( '{#ID#}', $new_shortcode_id, $value ) );
+							$value = $this->filter_import_value( $this->maybe_unserialize( str_replace( '{#ID#}', $new_shortcode_id, $value ) ) );
 						}
 						update_post_meta(
 							$new_shortcode_id,

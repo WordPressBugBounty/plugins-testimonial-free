@@ -265,7 +265,7 @@ class Frontend {
 			include SP_TFREE_PATH . 'Frontend/Views/partials/dynamic-style.php';
 		}
 		// Custom css merge with dynamic style.
-		$custom_css = isset( $setting_options['custom_css'] ) ? trim( html_entity_decode( $setting_options['custom_css'] ) ) : '';
+		$custom_css = isset( $setting_options['custom_css'] ) ? trim( wp_strip_all_tags( html_entity_decode( $setting_options['custom_css'] ) ) ) : ''; // Stripped after decoding, so an encoded tag cannot come back.
 		if ( ! empty( $custom_css ) ) {
 			$outline .= $custom_css;
 		}

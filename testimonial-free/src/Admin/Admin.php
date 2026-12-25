@@ -330,9 +330,11 @@ class Admin {
 		if ( post_type_exists( 'spt_testimonial' ) ) {
 			return;
 		}
+		// Stored names may predate save-time sanitising, and core prints the admin bar label
+		// (name_admin_bar, which falls back to singular_name) unescaped.
 		$settings      = get_option( 'sp_testimonial_pro_options' );
-		$singular_name = isset( $settings['tpro_singular_name'] ) ? $settings['tpro_singular_name'] : 'Testimonial';
-		$plural_name   = isset( $settings['tpro_plural_name'] ) ? $settings['tpro_plural_name'] : 'Testimonials';
+		$singular_name = isset( $settings['tpro_singular_name'] ) && is_scalar( $settings['tpro_singular_name'] ) ? sanitize_text_field( (string) $settings['tpro_singular_name'] ) : 'Testimonial';
+		$plural_name   = isset( $settings['tpro_plural_name'] ) && is_scalar( $settings['tpro_plural_name'] ) ? sanitize_text_field( (string) $settings['tpro_plural_name'] ) : 'Testimonials';
 		$capability    = apply_filters( 'sp_tfree_ui_permission', 'manage_options' );
 		$show_ui       = current_user_can( $capability ) ? true : false;
 		$labels        = apply_filters(

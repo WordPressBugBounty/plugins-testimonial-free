@@ -11,6 +11,7 @@ namespace ShapedPlugin\TestimonialFree\Frontend;
 
 use ShapedPlugin\TestimonialFree\Includes\Sanitizer;
 use ShapedPlugin\TestimonialFree\Blocks\API\APIHelper;
+use ShapedPlugin\TestimonialFree\Blocks\Includes\BlocksHelper;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
@@ -146,6 +147,8 @@ class Helper {
 			$paged = isset( $_GET[ "$paged" ] ) ? wp_unslash( absint( $_GET[ "$paged" ] ) ) : 1; // phpcs:ignore WordPress.Security.NonceVerification -- read-only operation, so can safely ignore it.
 			$args  = array(
 				'post_type'        => 'spt_testimonial',
+				'post_status'      => 'publish',
+				'has_password'     => false,
 				'orderby'          => $order_by,
 				'order'            => $order,
 				'paged'            => $paged,
@@ -155,11 +158,15 @@ class Helper {
 		} else {
 			$args = array(
 				'post_type'      => 'spt_testimonial',
+				'post_status'    => 'publish',
+				'has_password'   => false,
 				'orderby'        => $order_by,
 				'order'          => $order,
 				'posts_per_page' => $number_of_total_testimonials,
 			);
 		}
+		// Published, unprotected testimonials only: without a post_status an admin or admin-ajax request
+		// (view preview, page builder editors) would also list drafts and pending visitor submissions.
 		$args                                     = apply_filters( 'spt_testimonial_pro_query_args', $args, $post_id );
 		$post_query                               = new \WP_Query( $args );
 		$post_query->number_of_total_testimonials = $number_of_total_testimonials;
@@ -205,7 +212,7 @@ class Helper {
 		$testimonial = isset( $form_fields['testimonial'] ) ? $form_fields['testimonial'] : null;
 		include SP_TFREE_PATH . 'Frontend/Views/partials/form-style.php';
 		// Custom css merge with dynamic style.
-		$custom_css = isset( $setting_options['custom_css'] ) ? trim( html_entity_decode( $setting_options['custom_css'] ) ) : '';
+		$custom_css = isset( $setting_options['custom_css'] ) ? trim( wp_strip_all_tags( html_entity_decode( $setting_options['custom_css'] ) ) ) : ''; // Stripped after decoding, so an encoded tag cannot come back.
 		if ( ! empty( $custom_css ) ) {
 			$form_style .= $custom_css;
 		}
@@ -237,8 +244,8 @@ class Helper {
 		$reviewer_name         = isset( $shortcode_data['testimonial_client_name'] ) ? $shortcode_data['testimonial_client_name'] : '';
 		$star_rating           = isset( $shortcode_data['testimonial_client_rating'] ) ? $shortcode_data['testimonial_client_rating'] : '';
 		$reviewer_position     = isset( $shortcode_data['client_designation'] ) ? $shortcode_data['client_designation'] : '';
-		$testimonial_title_tag = isset( $shortcode_data['testimonial_title_tag'] ) ? $shortcode_data['testimonial_title_tag'] : 'h3';
-		$reviewer_name_tag     = ( isset( $shortcode_data['testimonial_name_tag'] ) && $shortcode_data['testimonial_name_tag'] ) ? $shortcode_data['testimonial_name_tag'] : 'h4';
+		$testimonial_title_tag = BlocksHelper::safe_heading_tag( $shortcode_data['testimonial_title_tag'] ?? 'h3', 'h3' ); // Printed as element names: only the select's own tags.
+		$reviewer_name_tag     = BlocksHelper::safe_heading_tag( $shortcode_data['testimonial_name_tag'] ?? 'h4', 'h4' );
 		// Image Settings.
 		$client_image = isset( $shortcode_data['client_image'] ) ? $shortcode_data['client_image'] : true;
 		$image_sizes  = isset( $shortcode_data['image_sizes'] ) ? $shortcode_data['image_sizes'] : 'tf-client-image-size';

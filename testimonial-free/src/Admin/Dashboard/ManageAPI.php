@@ -225,6 +225,29 @@ class ManageAPI {
 				}
 			);
 
+			// Custom JS and CSS are printed as script and style on the frontend and in the block editor.
+			// Like core's Additional CSS and Custom HTML, only a user who may post unfiltered HTML changes
+			// them; for anyone else (a multisite subsite administrator, DISALLOW_UNFILTERED_HTML) the stored
+			// values are kept as they are.
+			if ( ! current_user_can( 'unfiltered_html' ) ) {
+				$stored_settings = get_option( DashboardHelper::$sp_real_plugin_settings_key, array() );
+				$stored_settings = is_array( $stored_settings ) ? $stored_settings : array();
+				foreach ( array( 'custom_js', 'custom_css' ) as $raw_key ) {
+					if ( isset( $stored_settings[ $raw_key ] ) ) {
+						$new_settings[ $raw_key ] = $stored_settings[ $raw_key ];
+					} else {
+						unset( $new_settings[ $raw_key ] );
+					}
+				}
+			}
+
+			// The testimonial post type labels are built from these names (Admin::register_testimonial_post_type()).
+			foreach ( array( 'tpro_singular_name', 'tpro_plural_name' ) as $label_key ) {
+				if ( isset( $new_settings[ $label_key ] ) ) {
+					$new_settings[ $label_key ] = is_scalar( $new_settings[ $label_key ] ) ? sanitize_text_field( (string) $new_settings[ $label_key ] ) : '';
+				}
+			}
+
 			$was_allowed = rest_sanitize_boolean( DashboardHelper::get_plugin_settings( 'rtp_allow_anonymous_data', false ) );
 			$is_allowed  = rest_sanitize_boolean( $new_settings['rtp_allow_anonymous_data'] ?? false );
 			if ( $was_allowed && ! $is_allowed ) {

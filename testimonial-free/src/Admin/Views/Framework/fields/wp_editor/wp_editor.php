@@ -71,7 +71,7 @@ if ( ! class_exists( 'SPFTESTIMONIAL_Field_wp_editor' ) ) {
 
 			echo ( spftestimonial_wp_editor_api() ) ? '<div class="spftestimonial-wp-editor" data-editor-settings="' . esc_attr( json_encode( $editor_settings ) ) . '">' : '';
 
-			echo '<textarea name="' . esc_attr( $this->field_name() ) . '"' . $this->field_attributes( $attributes ) . $editor_height . '>' . $this->value . '</textarea>';// phpcs:ignore
+			echo '<textarea name="' . esc_attr( $this->field_name() ) . '"' . $this->field_attributes( $attributes ) . $editor_height . '>' . esc_textarea( $this->value ) . '</textarea>';// phpcs:ignore
 
 			echo ( spftestimonial_wp_editor_api() ) ? '</div>' : '';
 

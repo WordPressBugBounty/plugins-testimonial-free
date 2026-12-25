@@ -2,20 +2,20 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Real Testimonials 4.1.3\n"
+"Project-Id-Version: Real Testimonials 4.1.5\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/testimonial-free\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-04T06:56:57+00:00\n"
+"POT-Creation-Date: 2026-12-25T05:42:16+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: testimonial-free\n"
 
 #. Plugin Name of the plugin
-#: testimonial-free.php src/Admin/Admin.php:344
+#: testimonial-free.php src/Admin/Admin.php:346
 #: src/Admin/PageBuilders/Beaver/Beaver_Builder.php:35
 #: src/Admin/PageBuilders/Beaver/Beaver_Builder.php:135
 #: src/Admin/PageBuilders/Bricks/Bricks_Builder.php:71
@@ -65,8 +65,8 @@ msgstr ""
 
 #: src/Admin/Admin.php:224
 #: src/Admin/Admin.php:258
-#: src/Admin/Admin.php:347
-#: src/Admin/Admin.php:348
+#: src/Admin/Admin.php:349
+#: src/Admin/Admin.php:350
 msgid "Add New"
 msgstr ""
 
@@ -74,7 +74,7 @@ msgstr ""
 msgid "Add New View"
 msgstr ""
 
-#: src/Admin/Admin.php:226 src/Admin/Admin.php:260 src/Admin/Admin.php:349
+#: src/Admin/Admin.php:226 src/Admin/Admin.php:260 src/Admin/Admin.php:351
 #: src/Admin/Dashboard/SavedTemplates.php:65 dist/rtp-blocks.js
 #: dist/rtp-dashboard.js
 msgid "Edit"
@@ -151,70 +151,70 @@ msgid "You are only allowed to have one form in lite version."
 msgstr ""
 
 #. translators: %s is replaced with the testimonial plural name
-#: src/Admin/Admin.php:342
-#: src/Admin/Admin.php:346
+#: src/Admin/Admin.php:344
+#: src/Admin/Admin.php:348
 #, php-format
 msgid "All %s"
 msgstr ""
 
 #. translators: %s is replaced with the testimonial singular name
-#: src/Admin/Admin.php:351
+#: src/Admin/Admin.php:353
 #, php-format
 msgid "Edit %s"
 msgstr ""
 
 #. translators: %s is replaced with the testimonial singular name
-#: src/Admin/Admin.php:353
+#: src/Admin/Admin.php:355
 #, php-format
 msgid "New %s"
 msgstr ""
 
 #. translators: %s is replaced with the testimonial plural name
-#: src/Admin/Admin.php:355
+#: src/Admin/Admin.php:357
 #, php-format
 msgid "Search %s"
 msgstr ""
 
 #. translators: %s is replaced with the testimonial plural name
-#: src/Admin/Admin.php:357
+#: src/Admin/Admin.php:359
 #, php-format
 msgid "No %s found"
 msgstr ""
 
 #. translators: %s is replaced with the testimonial plural name
-#: src/Admin/Admin.php:359
+#: src/Admin/Admin.php:361
 #, php-format
 msgid "No %s found in Trash"
 msgstr ""
 
 #. translators: %s is replaced with the testimonial plural name
-#: src/Admin/Admin.php:361
+#: src/Admin/Admin.php:363
 #, php-format
 msgid "Parent %s"
 msgstr ""
 
 #. translators: %s is replaced with the testimonial singular name
-#: src/Admin/Admin.php:363
+#: src/Admin/Admin.php:365
 #, php-format
 msgid "%s Image"
 msgstr ""
 
 #. translators: %s is replaced with the testimonial singular name
-#: src/Admin/Admin.php:365
+#: src/Admin/Admin.php:367
 #, php-format
 msgid "Set %s image"
 msgstr ""
 
-#: src/Admin/Admin.php:366
+#: src/Admin/Admin.php:368
 msgid "Remove image"
 msgstr ""
 
-#: src/Admin/Admin.php:367
+#: src/Admin/Admin.php:369
 msgid "Use as image"
 msgstr ""
 
 #. translators: %s is replaced with the testimonial singular name
-#: src/Admin/Admin.php:376
+#: src/Admin/Admin.php:378
 #, php-format
 msgid "%s custom post type."
 msgstr ""
@@ -291,7 +291,7 @@ msgid "Widget"
 msgstr ""
 
 #: src/Admin/Dashboard/BlockUsage.php:777
-#: src/Admin/Dashboard/ManageAPI.php:413
+#: src/Admin/Dashboard/ManageAPI.php:436
 msgid "(no title)"
 msgstr ""
 
@@ -380,21 +380,21 @@ msgid "Invalid settings data."
 msgstr ""
 
 #. translators: 1: block name, 2: count of further blocks
-#: src/Admin/Dashboard/ManageAPI.php:470
+#: src/Admin/Dashboard/ManageAPI.php:493
 #, php-format
 msgid "%1$s +%2$d"
 msgstr ""
 
-#: src/Admin/Dashboard/ManageAPI.php:480
+#: src/Admin/Dashboard/ManageAPI.php:503
 msgid "You do not have permission to do that."
 msgstr ""
 
-#: src/Admin/Dashboard/ManageAPI.php:485
-#: src/Admin/Dashboard/ManageAPI.php:540
+#: src/Admin/Dashboard/ManageAPI.php:508
+#: src/Admin/Dashboard/ManageAPI.php:563
 msgid "Invalid nonce."
 msgstr ""
 
-#: src/Admin/Dashboard/ManageAPI.php:535
+#: src/Admin/Dashboard/ManageAPI.php:558
 msgid "Unauthorized access."
 msgstr ""
 
@@ -480,8 +480,8 @@ msgstr ""
 msgid "Real Testimonial Shortcode(s)"
 msgstr ""
 
-#: src/Admin/ElementAddons/Shortcode_Widget.php:137
-#: src/Admin/ElementAddons_Deprecated/Shortcode_Widget_Deprecated.php:152
+#: src/Admin/ElementAddons/Shortcode_Widget.php:139
+#: src/Admin/ElementAddons_Deprecated/Shortcode_Widget_Deprecated.php:154
 msgid "Select a shortcode"
 msgstr ""
 
@@ -3610,7 +3610,7 @@ msgstr ""
 #. translators: 1: words typed, 2: word limit.
 #. translators: Testimonial form length counter. 1: number of words typed, 2: the word limit.
 #: src/Blocks/BlockTypes/TestimonialSubmissionForm.php:219
-#: src/Frontend/Helper.php:353
+#: src/Frontend/Helper.php:360
 #, php-format
 msgid "%1$s words out of %2$s"
 msgstr ""
@@ -3618,7 +3618,7 @@ msgstr ""
 #. translators: 1: characters typed, 2: character limit.
 #. translators: Testimonial form length counter. 1: number of characters typed, 2: the character limit.
 #: src/Blocks/BlockTypes/TestimonialSubmissionForm.php:222
-#: src/Frontend/Helper.php:349
+#: src/Frontend/Helper.php:356
 #, php-format
 msgid "%1$s characters out of %2$s"
 msgstr ""
@@ -3762,7 +3762,7 @@ msgstr ""
 msgid "Client Image"
 msgstr ""
 
-#: src/Frontend/Helper.php:322
+#: src/Frontend/Helper.php:329
 msgid "No testimonials found"
 msgstr ""
 
@@ -3791,7 +3791,7 @@ msgid "One Star"
 msgstr ""
 
 #: src/Includes/Import_Export.php:106
-#: src/Includes/Import_Export.php:384
+#: src/Includes/Import_Export.php:408
 msgid "Nonce verification failed!"
 msgstr ""
 
@@ -3799,23 +3799,23 @@ msgstr ""
 msgid "You do not have permission to export."
 msgstr ""
 
-#: src/Includes/Import_Export.php:291
+#: src/Includes/Import_Export.php:315
 msgid "Unsupported post type in the import file."
 msgstr ""
 
-#: src/Includes/Import_Export.php:393
+#: src/Includes/Import_Export.php:417
 msgid "You do not have permission to import."
 msgstr ""
 
-#: src/Includes/Import_Export.php:400
+#: src/Includes/Import_Export.php:424
 msgid "Nothing to import."
 msgstr ""
 
-#: src/Includes/Import_Export.php:413
+#: src/Includes/Import_Export.php:437
 msgid "Invalid JSON data."
 msgstr ""
 
-#: src/Includes/Import_Export.php:422
+#: src/Includes/Import_Export.php:446
 msgid "The file does not contain any importable testimonials."
 msgstr ""
 
@@ -3910,6 +3910,28 @@ msgstr ""
 #: src/Includes/TFREE_Functions.php:125
 #, php-format
 msgid "Get Connected with %s"
+msgstr ""
+
+#: testimonial-free.php:88
+msgid "Holiday & New Year Sale:"
+msgstr ""
+
+#. translators: 1: Pro plugin name, 2: discount, e.g. 50%
+#: testimonial-free.php:90
+#, php-format
+msgid "get %1$s at up to <strong>%2$s off</strong>."
+msgstr ""
+
+#: testimonial-free.php:91
+msgid "Upgrade now"
+msgstr ""
+
+#: testimonial-free.php:92
+msgid "Dismiss this offer"
+msgstr ""
+
+#: testimonial-free.php:93
+msgid "Holiday sale offer"
 msgstr ""
 
 

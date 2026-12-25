@@ -39,7 +39,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	// Typography.
 	$section_title         = isset( $shortcode_data['section_title'] ) ? $shortcode_data['section_title'] : '';
 	$testimonial_title     = isset( $shortcode_data['testimonial_title'] ) ? $shortcode_data['testimonial_title'] : '';
-	$testimonial_title_tag = isset( $shortcode_data['testimonial_title_tag'] ) ? $shortcode_data['testimonial_title_tag'] : 'h3';
+	$testimonial_title_tag = \ShapedPlugin\TestimonialFree\Blocks\Includes\BlocksHelper::safe_heading_tag( $shortcode_data['testimonial_title_tag'] ?? 'h3', 'h3' );
 	$testimonial_text      = isset( $shortcode_data['testimonial_text'] ) ? $shortcode_data['testimonial_text'] : '';
 	$reviewer_name         = isset( $shortcode_data['testimonial_client_name'] ) ? $shortcode_data['testimonial_client_name'] : '';
 
