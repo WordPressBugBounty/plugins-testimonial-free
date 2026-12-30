@@ -4,7 +4,7 @@ Tags: testimonials, testimonial slider, review form, video testimonials, social 
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.1.5
+Stable tag: 4.1.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -386,6 +386,9 @@ Open a ticket at **[ShapedPlugin Support](https://shapedplugin.com/create-suppor
 32. Form labels and messages.
 
 == Changelog ==
+
+= 4.1.6 – Dec 30, 2026 =
+* Fixed: Testimonial blocks now load in the WordPress.com editor, so you can add and edit them there without a block error.
 
 = 4.1.5 – Dec 25, 2026 =
 * New: Brazilian Portuguese and Polish translations, so the plugin shows in your site's language.
@@ -888,6 +891,9 @@ Open a ticket at **[ShapedPlugin Support](https://shapedplugin.com/create-suppor
 * First Release
 
 == Upgrade Notice ==
+
+= 4.1.6 =
+Fixes a testimonial block error in the WordPress.com editor. Update recommended for WordPress.com sites.
 
 = 4.1.5 =
 Security fixes for protected and unapproved testimonials, plugin settings, and imports. Update recommended.

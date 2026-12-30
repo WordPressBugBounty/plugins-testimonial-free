@@ -1,0 +1,31 @@
+{
+    "compilerOptions": {
+        "baseUrl": ".",
+        "ignoreDeprecations": "6.0",
+        "moduleResolution": "node",
+        "paths": {
+            "@testimonial/components/*": [
+                "app/components/"
+            ],
+            "@testimonial/controls": [
+                "app/controls/controls.js"
+            ],
+            "@testimonial/constants": [
+                "app/constants/"
+            ],
+            "@testimonial/templates": [
+                "app/templates/"
+            ],
+            "@testimonial/hooks": [
+                "app/hooks/"
+            ],
+            "@testimonial/icons": [
+                "app/icons/"
+            ],
+        }
+    },
+    "exclude": [
+        "node_modules",
+        "build"
+    ]
+}
